@@ -255,7 +255,7 @@ def build_epub(articles, settings, now, path):
         "body{line-height:1.5} h1{font-size:1.5em;line-height:1.2} "
         ".meta{font-size:.85em;color:#555} blockquote{margin-left:1em;font-style:italic} "
         "pre{white-space:pre-wrap;font-size:.8em} li{margin-bottom:.4em} "
-        "figure{margin:1em 0;text-align:center;page-break-inside:avoid} "
+        "figure,figcaption{display:block;clear:both} figure{margin:1em 0;text-align:center;page-break-inside:avoid} "
         "img{display:block;max-width:100%;height:auto;margin:.7em auto} "
         "figcaption{margin:0;padding-top:.5em;font-size:.8em;line-height:1.3;color:#333} "
         ".hinted{line-height:2} rt{font-size:.65em;color:#333}"))

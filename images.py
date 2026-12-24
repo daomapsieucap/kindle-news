@@ -203,6 +203,13 @@ def download(url, user_agent):
         return None
 
 
+def width_style(data):
+    """Keep upright pictures small enough to share a page with their caption."""
+    with Image.open(io.BytesIO(data)) as picture:
+        shape = picture.height / picture.width
+    return f' style="width:{min(60, round(85 / shape))}%"' if shape > 1.05 else ""
+
+
 def place(bodies, user_agent):
     """Return the article bodies with working pictures only, and those pictures by file name."""
     # A last heading with only pictures below it is a list of other articles.
@@ -231,9 +238,12 @@ def place(bodies, user_agent):
             alt = re.search(r'alt="([^"]*)"', match[0])
             if source not in names or source not in sources:
                 return ""
-            return f'<img src="{names[source]}" alt="{alt[1] if alt else ""}"/>'
+            style = width_style(files[names[source]])
+            return f'<img src="{names[source]}" alt="{alt[1] if alt else ""}"{style}/>'
 
         body = re.sub(r"<img\b[^>]*>", picture, body)
+        # In a block of its own, so that no reader puts the caption beside the picture.
+        body = re.sub(r"<figure>((?:\s*<img\b[^>]*>)+)", r"<figure><div>\1</div>", body)
         # A caption without its picture would only confuse.
         body = re.sub(r"<figure>(?:(?!<img|</figure>).)*</figure>", "", body, flags=re.S)
         body = re.sub(r"<p>(\s|&nbsp;|\u00a0)*</p>", "", body)
