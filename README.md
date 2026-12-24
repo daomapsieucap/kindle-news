@@ -2,8 +2,6 @@
 
 <p align="center">Your favorite sites, as one short daily issue on your Kindle.</p>
 
-<p align="center"><picture><img src="docs/free.svg" alt="Price: free"></picture></p>
-
 <p align="center"><picture><img src="docs/preview.png" alt="Two Kindles: one shows the daily cover with a large date and headlines, the other an article with small word hints above two words" width="640"></picture></p>
 
 <p align="center"><sub>The cover on the lock screen, and an article with word hints</sub></p>
@@ -19,7 +17,7 @@
 | **No repeats** | Each article is sent once, and sources take turns |
 | **Private sources** | Your list can stay hidden, even in a public repository |
 
-It runs on GitHub Actions, so you don't need a server or a computer that stays on.
+It runs free on GitHub Actions, so you don't need a server or a computer that stays on.
 
 ## Set up
 
