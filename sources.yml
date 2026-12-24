@@ -11,6 +11,7 @@ settings:
   max_age_days: 7              # articles wait up to a week for their turn
   word_hints: english          # hints above harder English words: english, vietnamese or off
   skip_crime: true             # leave out stories that are mainly about violent crime
+  skip_religion: false         # true leaves out stories that are mainly about religion or spirituality
 
 # These are examples. Each source needs a name and a feed address, and the one that has
 # waited longest goes first. README.md shows how to use your own list without publishing it.

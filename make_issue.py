@@ -24,7 +24,7 @@ from ebooklib import epub
 
 from cover import make_cover
 from hints import add_hints, is_vietnamese, load_hints
-from topics import is_crime_story
+from topics import is_crime_story, is_religious_story
 
 HERE = Path(__file__).parent
 USER_AGENT = "Mozilla/5.0 (compatible; kindle-epub-reader/1.0)"
@@ -41,7 +41,8 @@ def log(message, private=""):
 
 
 def load_sources(config):
-    """The sources and record key from the SOURCES secret, or else the sources in the file."""
+    """The sources and record key from the SOURCES secret, or else the sources in the file.
+    Settings in the secret replace the ones in the file."""
     secret = os.environ.get("SOURCES", "").strip()
     if not secret:
         return config.get("sources") or [], ""
@@ -49,8 +50,9 @@ def load_sources(config):
         private = yaml.safe_load(secret)
         sources, key = private["sources"], str(private["record_key"])
         if key and sources and all(s["name"] and s["url"] for s in sources):
+            config["settings"].update(private.get("settings") or {})
             return sources, key
-    except (yaml.YAMLError, KeyError, TypeError):
+    except (yaml.YAMLError, KeyError, TypeError, ValueError):
         pass  # the error itself could print part of the secret
     sys.exit("The SOURCES secret is not readable. README.md shows what it should look like.")
 
@@ -177,7 +179,7 @@ def choose(by_source, budget_words, min_words, unwanted=lambda article: False, m
                 if article["words"] < min_words:
                     continue
                 if unwanted(article):
-                    log("  left out a crime story", f": {article['title']}")
+                    log("  left out by a topic filter", f": {article['title']}")
                     continue
                 if used + article["words"] > budget_words:
                     if article["words"] > budget_words:
@@ -330,9 +332,12 @@ def main():
     if len(failed) == len(sources):
         sys.exit("Every source failed, so no issue was made.")
 
+    unwanted = [is_about for setting, is_about in
+                (("skip_crime", is_crime_story), ("skip_religion", is_religious_story))
+                if settings.get(setting)]
     articles = choose(by_source, settings["max_minutes"] * settings["words_per_minute"],
                       settings["min_words"],
-                      is_crime_story if settings.get("skip_crime") else lambda article: False,
+                      lambda article: any(is_about(article) for is_about in unwanted),
                       settings.get("max_per_source", 99))
     if not articles:
         log("Nothing new this time.")

@@ -48,9 +48,10 @@ To use your own list without showing it, add a fourth secret named `SOURCES`. It
       - name: Example Magazine
         url: https://example.com/feed/
 
-The run logs then show numbers instead of source names and titles, and `seen.json` is scrambled with your key. Two things to know:
+The run logs then show numbers instead of source names and titles, and `seen.json` is scrambled with your key. Three things to know:
 
 - Keep the same key when you change your sources, or some articles may be sent twice.
+- You can add a `settings:` part to the secret too. Those settings replace the ones in `sources.yml`.
 - GitHub never shows a saved secret again, so keep your own copy of the text.
 
 ## Change the settings
@@ -67,6 +68,7 @@ These are at the top of `sources.yml`:
 | `max_age_days` | how old an article can be |
 | `word_hints` | `english`, `vietnamese` or `off` |
 | `skip_crime` | `true` leaves out stories that are mainly about violent crime |
+| `skip_religion` | `true` leaves out stories that are mainly about religion or spirituality |
 
 **Delivery time:** change the `cron` and `timezone` lines in `.github/workflows/kindle-issue.yml`. GitHub can start a job hours late or skip it, so the job tries every hour from 8:23 PM to 4:23 AM. The first try after midnight that works sends the issue, and the others do nothing.
 
@@ -81,7 +83,7 @@ On the Kindle, open Settings, then Device Options, and turn on Display Cover (ca
 - If a feed only has a teaser, the full text is taken from the article's web page. Paywalled articles are not unlocked, and some sites refuse automated readers.
 - Images inside articles are left out.
 - Word hints come from `hints.txt`, a hand-written list that you can edit. A hint gives the usual meaning of a word, which may not fit every sentence. Vietnamese articles get no hints.
-- The crime filter looks for certain words in English and Vietnamese, so it can miss a story or remove one by mistake.
+- The topic filters look for certain words in English and Vietnamese, so they can miss a story or remove one by mistake.
 - If one feed is broken, the issue is still made from the others. The run log in the Actions tab shows which one failed.
 - The issues are for your own reading. The articles belong to their publishers, so please don't share the EPUBs.
 
