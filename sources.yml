@@ -1,0 +1,23 @@
+# Edit this file to change what goes in your Kindle issue.
+# To go weekly: set max_minutes to 90, max_per_source to 3 and max_age_days to 8 here,
+# and change the cron line in .github/workflows/kindle-issue.yml.
+settings:
+  title: Kindle News
+  timezone: Asia/Ho_Chi_Minh   # GMT+7
+  max_minutes: 20              # the issue never plans more reading than this
+  words_per_minute: 230
+  min_words: 250               # skip short notes, and teasers whose full text is not open
+  max_per_source: 2            # no source gets more articles than this in one issue
+  max_age_days: 7              # articles wait up to a week for their turn
+  word_hints: english          # hints above harder English words: english, vietnamese or off
+  skip_crime: true             # leave out stories that are mainly about violent crime
+
+# These are examples. Each source needs a name and a feed address, and the one that has
+# waited longest goes first. README.md shows how to use your own list without publishing it.
+sources:
+  - name: BBC News
+    url: https://feeds.bbci.co.uk/news/world/rss.xml
+  - name: NASA
+    url: https://www.nasa.gov/feed/
+  - name: Smithsonian Magazine
+    url: https://www.smithsonianmag.com/rss/latest_articles/

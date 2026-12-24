@@ -1,0 +1,59 @@
+name: Kindle issue
+
+on:
+  schedule:
+    # For delivery by 5 AM. GitHub can start scheduled jobs hours late or skip them, so there is
+    # a try every hour from the evening before. The first one after midnight that works sends
+    # the issue, and the others do nothing. Only Saturdays: "23 0-4 * * 6"
+    - cron: "23 0-4,20-23 * * *"
+      timezone: "Asia/Ho_Chi_Minh"
+  workflow_dispatch:
+    inputs:
+      check_only:
+        description: Only test the source list and email details, send nothing
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kindle-issue
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}  # the newest seen.json, even if this run waited in line
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build and send
+        run: |
+          if [ "$CHECK_ONLY" = "true" ]; then
+            python make_issue.py --check
+          elif [ -n "$GMAIL_ADDRESS" ] && [ -n "$GMAIL_APP_PASSWORD" ] && [ -n "$KINDLE_EMAIL" ]; then
+            python make_issue.py --send $ONCE
+          else
+            echo "::warning::Not sent: add the three secrets described in README.md first."
+            python make_issue.py
+          fi
+        env:
+          CHECK_ONLY: ${{ inputs.check_only }}
+          ONCE: ${{ github.event_name == 'schedule' && '--once-a-day' || '' }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          KINDLE_EMAIL: ${{ secrets.KINDLE_EMAIL }}
+          SOURCES: ${{ secrets.SOURCES }}
+      - name: Remember what was sent
+        run: |
+          [ -f seen.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen.json
+          git diff --cached --quiet || { git commit -m "Remember sent articles"; git push; }
