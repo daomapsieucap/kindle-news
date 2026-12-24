@@ -1,14 +1,25 @@
-# Kindle News
+<h1 align="center">Kindle News</h1>
 
-Read the news on your Kindle instead of your phone. Every night this collects new articles from the feeds you choose, builds one short EPUB, and emails it to your Kindle before you wake up. It runs free on GitHub Actions, so you don't need a server or a computer that stays on.
+<p align="center">Your favorite sites, as one short daily issue on your Kindle.</p>
 
-<img src="docs/cover.png" alt="Sample cover: a large date with the day's headlines on black" width="260">
+<p align="center"><picture><img src="docs/free.svg" alt="Price: free"></picture></p>
 
-- **Full articles** where the site allows it, at most 20 minutes of reading a day
-- **A new cover every day** with the date and headlines, which also works as the lock screen
-- **Word hints:** short, simple meanings above harder English words, for people learning English
-- **No repeats**, and no source can take over an issue
-- **Private if you want:** your source list can stay hidden, even in a public repository
+<p align="center"><picture><img src="docs/preview.png" alt="Two Kindles: one shows the daily cover with a large date and headlines, the other an article with small word hints above two words" width="640"></picture></p>
+
+<p align="center"><sub>The cover on the lock screen, and an article with word hints</sub></p>
+
+## What you get
+
+| | |
+| --- | --- |
+| **A short daily read** | Up to 20 minutes, ready before you wake up |
+| **Full articles** | Not just teasers, where the site allows it |
+| **A new cover every day** | The date and headlines, also on your lock screen |
+| **Word hints** | Simple meanings above harder English words |
+| **No repeats** | Each article is sent once, and sources take turns |
+| **Private sources** | Your list can stay hidden, even in a public repository |
+
+It runs on GitHub Actions, so you don't need a server or a computer that stays on.
 
 ## Set up
 
