@@ -1,1146 +1,1146 @@
-# word | kind (n noun, v verb, a other) | simple English | Vietnamese
-abhorrent|a|hateful|ghê tởm
-abolish|v|end officially|bãi bỏ
-abrupt|a|sudden|đột ngột
-abruptly|a|suddenly|một cách đột ngột
-absurd|a|ridiculous|vô lý
-abundance|n|large amount|sự dồi dào
-abundant|a|more than enough|dồi dào
-abysmal|a|very bad|cực kỳ tệ
-abyss|n|very deep hole|vực thẳm
-accelerate|v|speed up|tăng tốc
-acclaimed|a|highly praised|được ca ngợi
-accomplice|n|helper in crime|đồng phạm
-accountability|n|taking responsibility|trách nhiệm giải trình
-accrue|v|build up|tích lũy
-accumulate|v|collect slowly|tích lũy
-accumulation|n|build-up|sự tích lũy
-accusation|n|claim of wrongdoing|lời buộc tội
-acquisition|n|buying, getting|sự mua lại
-acrimonious|a|angry and bitter|gay gắt
-adhere|v|stick to|tuân thủ
-adjacent|a|next to|liền kề
-advent|n|arrival|sự xuất hiện
-adversary|n|enemy, opponent|đối thủ
-adverse|a|harmful|bất lợi
-advocacy|n|public support|sự vận động ủng hộ
-affluent|a|rich|giàu có
-aftermath|n|time after an event|hậu quả
-akin|a|similar|tương tự
-alienate|v|push away|làm xa lánh
-align|v|bring into line|căn chỉnh
-alignment|n|being in line|sự liên kết
-allegation|n|claim without proof|cáo buộc
-allege|v|claim without proof|cáo buộc
-allegedly|a|people claim|được cho là
-alleviate|v|make less bad|làm giảm bớt
-allocate|v|give out, set aside|phân bổ
-allocation|n|share given out|sự phân bổ
-allure|n|attraction|sức hút
-aloof|a|cold, distant|xa cách
-altruism|n|caring for others|lòng vị tha
-ambiguity|n|unclear meaning|sự mơ hồ
-ambiguous|a|not clear|mơ hồ
-ambition|n|strong wish|tham vọng
-amend|v|change, correct|sửa đổi
-amid|a|during, among|giữa lúc
-ample|a|more than enough|dư dả
-amplify|v|make stronger|khuếch đại
-analogous|a|similar|tương tự
-analogy|n|comparison|phép so sánh
-ancestral|a|from past family|thuộc tổ tiên
-anecdote|n|short true story|giai thoại
-annotate|v|add notes to|chú thích
-anomaly|n|something unusual|điều bất thường
-anonymity|n|hidden identity|sự ẩn danh
-anonymous|a|name not known|ẩn danh
-antagonistic|a|unfriendly|đối địch
-anticipate|v|expect|dự đoán
-antiquated|a|very old-fashioned|lỗi thời
-apathy|n|lack of interest|sự thờ ơ
-aphorism|n|short wise saying|châm ngôn
-aplomb|n|calm confidence|sự điềm tĩnh
-apparatus|n|equipment|thiết bị
-apprehensive|a|worried|lo lắng
-arbitrarily|a|without a reason|một cách tùy tiện
-arbitrary|a|without a reason|tùy tiện
-arduous|a|very hard, tiring|gian khổ
-articulate|v|express clearly|diễn đạt rõ
-ascertain|v|find out|xác định
-aspiration|n|hope, goal|khát vọng
-aspire|v|hope to become|khao khát
-assassination|n|political murder|vụ ám sát
-assertion|n|strong statement|lời khẳng định
-astonishing|a|very surprising|đáng kinh ngạc
-astounding|a|very surprising|gây sửng sốt
-astute|a|clever, sharp|sắc sảo
-astutely|a|cleverly|một cách sắc sảo
-atrocity|n|very cruel act|hành động tàn bạo
-attain|v|reach, achieve|đạt được
-attrition|n|slow loss|sự hao mòn
-audacious|a|very bold|táo bạo
-augment|v|add to, increase|tăng thêm
-auspicious|a|promising|tốt lành
-austere|a|plain, strict|khắc khổ
-austerity|n|cutting spending|chính sách thắt lưng buộc bụng
-authoritarian|a|demanding obedience|độc đoán
-autonomous|a|self-running|tự chủ
-autonomy|n|self-rule|quyền tự chủ
-avert|v|prevent|ngăn chặn
-backlash|n|angry reaction|phản ứng dữ dội
-baffle|v|confuse fully|làm bối rối
-barrage|n|heavy attack|đợt tấn công dồn dập
-bedrock|n|solid base|nền tảng
-belated|a|late|muộn màng
-beleaguered|a|in deep trouble|bị bủa vây
-belittle|v|make seem small|coi thường
-benchmark|n|standard to compare|tiêu chuẩn
-benevolent|a|kind|nhân từ
-benign|a|harmless|lành tính
-bewildering|a|very confusing|gây bối rối
-bias|n|unfair preference|thiên kiến
-biased|a|unfair, one-sided|thiên vị
-bifurcate|v|split in two|chia đôi
-bilateral|a|between two sides|song phương
-blatant|a|openly bad|trắng trợn
-bleak|a|without hope|ảm đạm
-blithely|a|without worrying|một cách vô tư
-blockade|n|blocking of a place|sự phong tỏa
-bolster|v|support, strengthen|củng cố
-boon|n|big help|lợi ích lớn
-bottleneck|n|point of slowdown|điểm nghẽn
-brazen|a|bold, shameless|trơ tráo
-breach|n|break of rule or wall|sự vi phạm
-breakthrough|n|big discovery|bước đột phá
-brevity|n|being short|sự ngắn gọn
-brink|n|edge|bờ vực
-brisk|a|quick, active|nhanh nhẹn
-broaden|v|make wider|mở rộng
-burgeoning|a|growing fast|phát triển nhanh
-buoyant|a|cheerful, rising|sôi nổi
-bureaucracy|n|slow official system|bộ máy quan liêu
-bypass|v|go around|bỏ qua
-candid|a|honest, open|thẳng thắn
-candor|n|honesty|sự thẳng thắn
-capitulate|v|give in|đầu hàng
-captivate|v|hold attention|làm say mê
-cardiac|a|of the heart|thuộc về tim
-cardiologist|n|heart doctor|bác sĩ tim mạch
-casualty|n|person hurt or killed|thương vong
-catalyst|n|cause of change|chất xúc tác
-catastrophe|n|terrible disaster|thảm họa
-catastrophic|a|extremely harmful|thảm khốc
-categorically|a|completely, firmly|một cách dứt khoát
-causal|a|about causes|thuộc nhân quả
-caveat|n|warning, limit|điều cần lưu ý
-censor|v|remove banned parts|kiểm duyệt
-censorship|n|banning of content|sự kiểm duyệt
-chaotic|a|without order|hỗn loạn
-circumspect|a|careful|thận trọng
-circumvent|v|find a way around|lách
-clandestine|a|secret|bí mật
-clarity|n|clearness|sự rõ ràng
-clout|n|influence|sức ảnh hưởng
-coalesce|v|come together|hợp nhất
-coerce|v|force|ép buộc
-coercion|n|use of force|sự ép buộc
-cognition|n|thinking|nhận thức
-cognitive|a|about thinking|thuộc nhận thức
-coherent|a|clear, logical|mạch lạc
-cohesion|n|sticking together|sự gắn kết
-cohort|n|group studied|nhóm
-coincide|v|happen together|trùng hợp
-collateral|n|property as guarantee|tài sản thế chấp
-collude|v|plot secretly|thông đồng
-collusion|n|secret cooperation|sự thông đồng
-commemorate|v|honor, remember|tưởng niệm
-commensurate|a|equal in size|tương xứng
-commonality|n|shared feature|điểm chung
-compel|v|force|buộc
-compelling|a|very convincing|thuyết phục
-complacency|n|being too relaxed|sự tự mãn
-complacent|a|too relaxed|tự mãn
-complicit|a|sharing the guilt|đồng lõa
-complicity|n|sharing the guilt|sự đồng lõa
-comprehensive|a|complete|toàn diện
-comprise|v|be made up of|bao gồm
-concede|v|admit|thừa nhận
-conceivable|a|possible to imagine|có thể hình dung
-concoct|v|make up, mix|bịa ra
-concurrently|a|at the same time|đồng thời
-condemn|v|strongly criticize|lên án
-condemnation|n|strong criticism|sự lên án
-condescending|a|acting superior|trịch thượng
-confiscate|v|take away officially|tịch thu
-conflate|v|mix up, treat as one|đánh đồng
-conform|v|follow the rules|tuân theo
-confound|v|confuse|làm bối rối
-confront|v|face, challenge|đối mặt
-conglomerate|n|very large company|tập đoàn
-conjecture|n|unproven idea|phỏng đoán
-connotation|n|suggested meaning|hàm ý
-consensus|n|general agreement|sự đồng thuận
-consequential|a|important|quan trọng
-consortium|n|group of companies|liên doanh
-conspicuous|a|easy to notice|dễ thấy
-constituent|n|voter; part|cử tri; thành phần
-constrain|v|limit|hạn chế
-constraint|n|limit|sự ràng buộc
-contemplate|v|think about deeply|suy ngẫm
-contempt|n|lack of respect|sự khinh thường
-contend|v|claim, compete|cho rằng
-contentious|a|causing argument|gây tranh cãi
-contingent|a|depending on|tùy thuộc
-contradictory|a|saying the opposite|mâu thuẫn
-contrive|v|plan cleverly|xoay xở
-controversial|a|causing argument|gây tranh cãi
-convene|v|call a meeting|triệu tập
-convoluted|a|too complicated|rắc rối
-copious|a|plentiful|dồi dào
-corroborate|v|support with proof|chứng thực
-counterintuitive|a|not as you'd expect|trái với trực giác
-counterpart|n|matching person|người đồng cấp
-counterproductive|a|having a bad effect|phản tác dụng
-covert|a|secret|bí mật
-crackdown|n|strict action|cuộc trấn áp
-credence|n|belief|sự tin tưởng
-credibility|n|being trusted|uy tín
-credible|a|believable|đáng tin
-criterion|n|standard for judging|tiêu chí
-criteria|a|standards for judging|các tiêu chí
-crucial|a|very important|then chốt
-crucially|a|most importantly|quan trọng là
-culminate|v|end at a high point|lên đến đỉnh điểm
-culprit|n|guilty one, cause|thủ phạm
-cumbersome|a|slow and awkward|cồng kềnh
-curb|v|limit|kiềm chế
-curtail|v|cut short|cắt giảm
-cynical|a|distrusting people|hoài nghi
-cynicism|n|distrust of people|sự hoài nghi
-dabble|v|try a little|làm thử cho vui
-daunting|a|scary, very hard|đáng ngại
-dearth|n|lack|sự khan hiếm
-debacle|n|total failure|thất bại ê chề
-debilitating|a|making very weak|làm suy nhược
-debunk|v|prove false|vạch trần
-decipher|v|work out the meaning|giải mã
-decisive|a|settling the matter|mang tính quyết định
-decouple|v|separate|tách rời
-decry|v|criticize openly|chỉ trích
-deem|v|consider|coi là
-defective|a|faulty|bị lỗi
-defer|v|delay|trì hoãn
-defiance|n|open refusal to obey|sự thách thức
-defiant|a|refusing to obey|thách thức
-deficiency|n|lack of something|sự thiếu hụt
-deficit|n|shortage of money|thâm hụt
-definitive|a|final, certain|dứt khoát
-deflect|v|turn aside|làm chệch hướng
-defunct|a|no longer existing|không còn tồn tại
-defy|v|refuse to obey|chống lại
-degenerate|v|get worse|thoái hóa
-deign|v|agree unwillingly|hạ cố
-delegation|n|group of officials|phái đoàn
-deliberately|a|on purpose|cố ý
-delineate|v|describe clearly|phân định
-delude|v|trick, fool|lừa dối
-delusion|n|false belief|ảo tưởng
-demise|n|end, death|sự sụp đổ
-demographic|a|about population|thuộc nhân khẩu học
-denizen|n|person living there|cư dân
-denounce|v|criticize openly|tố cáo
-deplete|v|use up|làm cạn kiệt
-deplorable|a|very bad|tồi tệ
-deploy|v|put into use|triển khai
-deployment|n|putting into use|sự triển khai
-deprive|v|take away from|tước đoạt
-derail|v|cause to fail|làm trật hướng
-deride|v|laugh at|chế nhạo
-derive|v|get from|bắt nguồn
-derogatory|a|insulting|xúc phạm
-despair|n|loss of hope|sự tuyệt vọng
-destabilize|v|make unsteady|gây mất ổn định
-destine|v|set by fate|định sẵn
-detain|v|hold in custody|tạm giữ
-deter|v|discourage|ngăn cản
-deteriorate|v|get worse|xấu đi
-deterrent|n|thing that stops people|biện pháp răn đe
-detrimental|a|harmful|có hại
-devastate|v|destroy|tàn phá
-deviate|v|move away from|đi lệch
-deviation|n|difference from normal|sự sai lệch
-devise|v|invent, plan|nghĩ ra
-devoid|a|completely without|không hề có
-dialect|n|local form of language|phương ngữ
-dichotomy|n|split into two|sự phân đôi
-dilemma|n|hard choice|tình thế khó xử
-diligent|a|hard-working|siêng năng
-diminish|v|make or get smaller|giảm bớt
-disarmament|n|giving up weapons|giải trừ quân bị
-discard|v|throw away|vứt bỏ
-discern|v|notice, see|nhận ra
-disclose|v|make known|tiết lộ
-disclosure|n|making facts known|sự tiết lộ
-discourse|n|serious discussion|cuộc thảo luận
-discredit|v|damage trust in|làm mất uy tín
-discreet|a|careful, private|kín đáo
-discrepancy|n|difference, mismatch|sự khác biệt
-discrete|a|separate|riêng biệt
-disdain|n|lack of respect|sự khinh thường
-disgruntled|a|unhappy, annoyed|bất mãn
-disingenuous|a|not sincere|không thành thật
-disinformation|n|false news on purpose|tin giả
-dismal|a|very bad, sad|ảm đạm
-dismantle|v|take apart|tháo dỡ
-dismissal|n|firing; rejection|sự sa thải; bác bỏ
-disparity|n|unfair difference|sự chênh lệch
-dispel|v|make go away|xua tan
-displace|v|force out|thay thế, di dời
-disproof|n|proof it is false|sự bác bỏ
-disprove|v|prove false|bác bỏ
-disproportionate|a|too large or small|không cân xứng
-disproportionately|a|more than is fair|không cân xứng
-disrupt|v|disturb, interrupt|làm gián đoạn
-disruption|n|disturbance|sự gián đoạn
-disruptive|a|causing big change|gây xáo trộn
-dissect|v|study in detail|mổ xẻ
-disseminate|v|spread|phổ biến
-dissent|n|disagreement|sự bất đồng
-dissident|n|government critic|người bất đồng chính kiến
-dissuade|v|persuade not to|can ngăn
-distill|v|take the main part|chắt lọc
-distort|v|twist, change|bóp méo
-distortion|n|twisting of truth|sự bóp méo
-diverge|v|go separate ways|tách ra
-divergence|n|growing difference|sự khác biệt
-divisive|a|causing disagreement|gây chia rẽ
-dormant|a|not active now|không hoạt động
-dread|n|great fear|nỗi sợ
-dubious|a|doubtful|đáng ngờ
-durable|a|lasting long|bền
-dwindle|v|get smaller|giảm dần
-eavesdrop|v|listen secretly|nghe lén
-eclipse|v|do better than|làm lu mờ
-edict|n|official order|sắc lệnh
-edifice|n|large building|tòa nhà lớn
-efficacy|n|how well it works|hiệu quả
-egregious|a|extremely bad|quá đáng
-elaborate|a|detailed, complex|công phu
-elated|a|very happy|phấn khởi
-elicit|v|draw out|gợi ra
-eligibility|n|right to take part|tính đủ điều kiện
-eligible|a|allowed, qualified|đủ điều kiện
-elixir|n|magic drink|thuốc tiên
-eloquent|a|speaking well|hùng hồn
-elude|v|escape from|lẩn tránh
-elusive|a|hard to find|khó nắm bắt
-emanate|v|come from|phát ra
-emancipation|n|being set free|sự giải phóng
-embark|v|begin|bắt tay vào
-embed|v|fix inside|nhúng vào
-embellish|v|add details|thêm thắt
-embody|v|represent|là hiện thân
-embroil|v|pull into trouble|lôi kéo vào
-emerge|v|appear, come out|xuất hiện
-emergence|n|first appearance|sự xuất hiện
-emphatic|a|strong and clear|dứt khoát
-empirical|a|based on testing|dựa trên thực nghiệm
-emulate|v|copy, imitate|noi theo
-encompass|v|include|bao gồm
-encroach|v|slowly take over|xâm lấn
-endeavor|n|serious effort|nỗ lực
-endemic|a|common in one place|đặc hữu
-endorse|v|support publicly|ủng hộ
-endorsement|n|public support|sự ủng hộ
-endure|v|last; suffer|chịu đựng
-enigma|n|mystery|điều bí ẩn
-enigmatic|a|mysterious|bí ẩn
-enlist|v|get help from|nhờ đến
-enormously|a|very much|vô cùng
-enshrine|v|protect by law|bảo vệ bằng luật
-ensue|v|follow, result|xảy ra sau đó
-entail|v|involve|đòi hỏi
-entangle|v|catch in a knot|làm vướng vào
-entanglement|n|being tied together|sự vướng mắc
-entice|v|attract, tempt|lôi kéo
-entrench|v|fix firmly|ăn sâu
-enumerate|v|list one by one|liệt kê
-envision|v|imagine|hình dung
-ephemeral|a|lasting a short time|phù du
-epistemic|a|about knowledge|thuộc tri thức
-epitome|n|perfect example|hình mẫu
-equilibrium|n|balance|sự cân bằng
-equitable|a|fair|công bằng
-equivalence|n|being equal|sự tương đương
-eradicate|v|remove completely|xóa bỏ hoàn toàn
-erode|v|wear away|xói mòn
-erosion|n|slow wearing away|sự xói mòn
-erratic|a|not regular|thất thường
-erroneous|a|wrong|sai lầm
-escalate|v|get more serious|leo thang
-escalation|n|getting more serious|sự leo thang
-eschew|v|avoid on purpose|tránh
-espouse|v|support an idea|tán thành
-ethos|n|shared beliefs|tinh thần chung
-euphemism|n|softer word|uyển ngữ
-euphemistically|a|in softer words|nói giảm nói tránh
-evade|v|avoid, escape|trốn tránh
-evasion|n|avoiding a duty|sự trốn tránh
-evict|v|force out of a home|đuổi khỏi nhà
-evoke|v|bring to mind|gợi lên
-exacerbate|v|make worse|làm trầm trọng thêm
-exasperate|v|annoy greatly|làm bực tức
-exclusion|n|leaving out|sự loại trừ
-exempt|a|free from a rule|được miễn
-exemption|n|freedom from a rule|sự miễn trừ
-exert|v|use, apply|tác động
-exhaustive|a|complete, thorough|toàn diện
-exhilarating|a|very exciting|đầy phấn khích
-exodus|n|many people leaving|cuộc di cư
-exonerate|v|clear of blame|minh oan
-exorbitant|a|much too high|quá cao
-expedite|v|speed up|đẩy nhanh
-explicit|a|clear, direct|rõ ràng
-explicitly|a|clearly, directly|một cách rõ ràng
-exponentially|a|faster and faster|theo cấp số nhân
-extort|v|get by threats|tống tiền
-extortion|n|getting money by threats|sự tống tiền
-extravagant|a|costing too much|xa hoa
-exuberant|a|full of energy|tràn đầy sức sống
-fabricate|v|make up, invent|bịa đặt
-facet|n|side, part|khía cạnh
-facilitate|v|make easier|tạo điều kiện
-faction|n|group within a group|phe phái
-fallacy|n|false idea|ngụy biện
-fallout|n|bad results|hậu quả
-falter|v|become weaker|chùn bước
-fanfare|n|loud celebration|sự phô trương
-fathom|v|understand|hiểu thấu
-feasibility|n|chance it can be done|tính khả thi
-feasible|a|possible to do|khả thi
-ferocious|a|fierce, violent|dữ dội
-fervent|a|with strong feeling|nhiệt thành
-fervor|n|strong feeling|sự nhiệt thành
-feud|n|long quarrel|mối thù
-fiasco|n|total failure|thất bại thảm hại
-fickle|a|changing often|hay thay đổi
-fiercely|a|very strongly|một cách dữ dội
-finite|a|limited|có hạn
-fixation|n|too much interest|sự ám ảnh
-flagrant|a|openly wrong|trắng trợn
-flagship|n|best, main one|sản phẩm chủ lực
-flaw|n|weak point, mistake|lỗi, khuyết điểm
-flawless|a|perfect|hoàn hảo
-flawlessly|a|perfectly|một cách hoàn hảo
-fledgling|a|new, not experienced|non trẻ
-flimsy|a|weak, thin|mỏng manh
-flounder|v|struggle|chật vật
-flourish|v|grow well|phát triển mạnh
-fluctuate|v|go up and down|dao động
-fluctuation|n|going up and down|sự dao động
-flurry|n|sudden activity|sự dồn dập
-foment|v|stir up trouble|kích động
-foothold|n|secure position|chỗ đứng
-foray|n|first attempt|bước thử sức
-foreboding|n|feeling of danger|điềm báo
-foreseeable|a|possible to predict|có thể thấy trước
-forge|v|create with effort|tạo dựng
-formidable|a|strong, impressive|đáng gờm
-formulate|v|develop, put in words|xây dựng
-forthcoming|a|coming soon|sắp tới
-fortify|v|make stronger|củng cố
-fortuitous|a|lucky, by chance|tình cờ may mắn
-fracas|n|noisy fight|cuộc ẩu đả
-fragile|a|easily broken|mong manh
-frantic|a|hurried, panicked|cuống cuồng
-frantically|a|in a panicked hurry|một cách cuống cuồng
-fraught|a|full of problems|đầy rẫy
-frenetic|a|fast, uncontrolled|cuồng nhiệt
-frenzy|n|wild excitement|sự điên cuồng
-friction|n|conflict; rubbing|sự va chạm
-frisson|n|small thrill|cảm giác rùng mình
-frivolous|a|not serious|phù phiếm
-frugal|a|careful with money|tiết kiệm
-furor|n|public anger|sự phẫn nộ
-futile|a|useless|vô ích
-galvanize|v|push into action|thúc đẩy
-gargantuan|a|huge|khổng lồ
-garner|v|collect, win|thu được
-generalize|v|apply broadly|khái quát hóa
-gimmick|n|trick for attention|chiêu trò
-glean|v|learn bit by bit|thu thập
-gleefully|a|very happily|một cách hân hoan
-grapple|v|struggle with|vật lộn
-grassroots|a|from ordinary people|cấp cơ sở
-gratuitous|a|not needed|không cần thiết
-grievance|n|complaint|lời than phiền
-grudge|n|old anger|mối hận
-grueling|a|very tiring|kiệt sức
-guardrail|n|safety limit|rào chắn an toàn
-guise|n|false appearance|vỏ bọc
-gullible|a|easily tricked|cả tin
-haggle|v|argue over price|mặc cả
-halt|v|stop|dừng lại
-hallmark|n|typical feature|dấu ấn
-hamper|v|make difficult|cản trở
-haphazard|a|without a plan|bừa bãi
-harness|v|control and use|khai thác
-hasten|v|make faster|đẩy nhanh
-haunt|v|keep troubling|ám ảnh
-havoc|n|great damage|sự tàn phá
-hazardous|a|dangerous|nguy hiểm
-hefty|a|large, heavy|lớn, nặng
-hegemony|n|control over others|quyền bá chủ
-heighten|v|increase|làm tăng
-heresy|n|forbidden belief|dị giáo
-heterogeneous|a|of mixed kinds|không đồng nhất
-hiatus|n|break, pause|sự gián đoạn
-hinder|v|make difficult|cản trở
-hindrance|n|thing in the way|trở ngại
-hindsight|n|looking back|nhìn lại quá khứ
-hoard|v|collect and keep|tích trữ
-hoax|n|trick, false story|trò lừa
-homogeneous|a|all the same kind|đồng nhất
-hubris|n|too much pride|sự ngạo mạn
-hypocrisy|n|not doing as you say|đạo đức giả
-hypothesis|n|idea to test|giả thuyết
-hypothesize|v|suggest an idea|đưa ra giả thuyết
-hypothetical|a|imagined|giả định
-ideology|n|system of beliefs|hệ tư tưởng
-idiosyncratic|a|unusual, personal|khác thường
-illicit|a|illegal|bất hợp pháp
-illuminate|v|light up, explain|làm sáng tỏ
-illuminating|a|helping understand|làm sáng tỏ
-illusion|n|false picture|ảo tưởng
-immense|a|very large|khổng lồ
-immensely|a|very much|vô cùng
-immerse|v|put deep into|đắm mình
-imminent|a|about to happen|sắp xảy ra
-immutable|a|never changing|bất biến
-impair|v|damage, weaken|làm suy yếu
-impairment|n|loss of ability|sự suy giảm
-impart|v|give, pass on|truyền đạt
-impartial|a|fair, not biased|công tâm
-impasse|n|no way forward|bế tắc
-impeccable|a|perfect|hoàn hảo
-impede|v|slow down, block|cản trở
-impediment|n|thing in the way|trở ngại
-impending|a|coming soon|sắp xảy ra
-impenetrable|a|impossible to enter|không thể xuyên qua
-imperative|a|necessary, urgent|cấp thiết
-impetus|n|driving force|động lực
-implausible|a|hard to believe|khó tin
-implement|v|put into action|thực hiện
-implicate|v|show was involved|liên lụy
-implication|n|possible result|hệ quả
-implicit|a|not said directly|ngầm
-implicitly|a|without saying it|một cách ngầm
-imply|v|suggest|ngụ ý
-impose|v|force on people|áp đặt
-improbable|a|not likely|khó xảy ra
-impromptu|a|not planned|ngẫu hứng
-impulse|n|sudden wish|sự bốc đồng
-inadvertent|a|not on purpose|vô ý
-inadvertently|a|by accident|một cách vô ý
-inane|a|silly|ngớ ngẩn
-incendiary|a|causing anger or fire|kích động
-incentive|n|reason to do it|động lực
-inception|n|beginning|sự khởi đầu
-incessant|a|never stopping|không ngừng
-incidence|n|how often it happens|tỷ lệ xảy ra
-incoherent|a|not making sense|rời rạc
-incomprehensible|a|cannot be understood|không thể hiểu
-inconsequential|a|not important|không quan trọng
-incremental|a|step by step|từng bước
-incumbent|n|current office holder|người đương nhiệm
-incur|v|bring on oneself|gánh chịu
-indefinitely|a|with no end set|vô thời hạn
-indictment|n|formal charge|bản cáo trạng
-indifference|n|not caring|sự thờ ơ
-indifferent|a|not caring|thờ ơ
-indigenous|a|native|bản địa
-indignant|a|angry at unfairness|phẫn nộ
-indignantly|a|angrily|một cách phẫn nộ
-indignity|n|loss of respect|sự sỉ nhục
-indispensable|a|completely necessary|không thể thiếu
-indisputable|a|certainly true|không thể chối cãi
-indistinguishable|a|exactly alike|không thể phân biệt
-induce|v|cause|gây ra
-ineffable|a|beyond words|không tả xiết
-inept|a|without skill|vụng về
-inertia|n|not wanting to change|sức ì
-inevitability|n|being sure to happen|tính tất yếu
-inevitable|a|sure to happen|không thể tránh khỏi
-inevitably|a|as is sure to happen|tất yếu
-inexorable|a|impossible to stop|không thể ngăn lại
-infamous|a|known for bad things|khét tiếng
-infer|v|work out from facts|suy ra
-inference|n|conclusion from facts|sự suy luận
-infiltrate|v|enter secretly|xâm nhập
-inflict|v|cause harm|gây ra
-influx|n|large arrival|làn sóng đổ vào
-infringe|v|break a rule or right|vi phạm
-infringement|n|breaking a right|sự vi phạm
-ingenious|a|very clever|tài tình
-ingenuity|n|clever thinking|sự khéo léo
-inherent|a|natural, built in|vốn có
-inherently|a|by its nature|vốn dĩ
-inhibit|v|hold back, slow|ức chế
-innate|a|there from birth|bẩm sinh
-innocuous|a|harmless|vô hại
-inquiry|n|investigation|cuộc điều tra
-insatiable|a|never satisfied|không biết chán
-inscrutable|a|hard to understand|khó hiểu
-insidious|a|slowly harmful|âm thầm gây hại
-insinuate|v|suggest something bad|bóng gió
-insistence|n|refusing to give up|sự khăng khăng
-insolvent|a|unable to pay debts|vỡ nợ
-instigate|v|cause to start|xúi giục
-instill|v|teach slowly|thấm nhuần
-insular|a|closed to outsiders|khép kín
-insurgent|n|rebel fighter|quân nổi dậy
-insurmountable|a|impossible to beat|không thể vượt qua
-intangible|a|not able to be touched|vô hình
-interlocutor|n|person talked with|người đối thoại
-interloper|n|unwanted person|kẻ xâm nhập
-intermittent|a|stopping and starting|không liên tục
-intertwine|v|join closely|đan xen
-intimidate|v|frighten|đe dọa
-intractable|a|very hard to solve|nan giải
-intricate|a|with many details|phức tạp
-intrigue|v|interest greatly|gây tò mò
-intrinsic|a|natural, built in|bên trong, vốn có
-intrinsically|a|by its nature|về bản chất
-intrusive|a|entering unwanted|xâm phạm
-intuition|n|knowing by feeling|trực giác
-intuitive|a|easy to understand|trực quan
-inundate|v|flood|tràn ngập
-invariably|a|always|luôn luôn
-invincible|a|unbeatable|bất khả chiến bại
-invoke|v|call on, use|viện dẫn
-irate|a|very angry|giận dữ
-ironically|a|opposite to expected|trớ trêu thay
-irreversible|a|cannot be undone|không thể đảo ngược
-jeopardize|v|put in danger|gây nguy hiểm
-jeopardy|n|danger|sự nguy hiểm
-judicious|a|wise, careful|sáng suốt
-juxtapose|v|put side by side|đặt cạnh nhau
-juxtaposition|n|placing side by side|sự đặt cạnh nhau
-keen|a|very interested|hăng hái
-kinship|n|family tie|quan hệ họ hàng
-lackluster|a|dull, weak|mờ nhạt
-lament|v|express sadness|than thở
-landmark|a|very important|mang tính bước ngoặt
-languish|v|stay in a bad state|mòn mỏi
-latent|a|hidden, not active|tiềm ẩn
-laudable|a|deserving praise|đáng khen
-launder|v|hide illegal money|rửa tiền
-lavish|a|rich, expensive|xa hoa
-layoff|n|job cut|sự sa thải
-legitimacy|n|being lawful, accepted|tính chính danh
-legitimate|a|lawful, reasonable|chính đáng
-lenient|a|not strict|khoan dung
-lethal|a|deadly|gây chết người
-lethargic|a|without energy|uể oải
-leverage|v|use for advantage|tận dụng
-lifeline|n|vital help|phao cứu sinh
-likelihood|n|chance, probability|khả năng xảy ra
-liken|v|compare to|ví như
-linger|v|stay a long time|nán lại
-litigation|n|court case|vụ kiện tụng
-loom|v|come near as a threat|lờ mờ hiện ra
-loophole|n|gap in the law|kẽ hở
-lucid|a|clear|sáng suốt
-lucrative|a|making much money|sinh lợi
-ludicrous|a|ridiculous|lố bịch
-lure|v|attract, tempt|dụ dỗ
-lurk|v|wait hidden|ẩn nấp
-magnitude|n|size, importance|tầm cỡ
-malevolent|a|wanting to do harm|ác ý
-malicious|a|meant to harm|độc hại
-maliciously|a|in order to harm|một cách ác ý
-malign|v|say bad things about|nói xấu
-manageable|a|possible to handle|có thể quản lý
-mandatory|a|required|bắt buộc
-manifest|v|show clearly|biểu lộ
-manifestation|n|sign, clear example|sự biểu hiện
-manipulate|v|control cleverly|thao túng
-manipulation|n|clever control|sự thao túng
-marginal|a|very small|không đáng kể
-marginalize|v|treat as unimportant|gạt ra ngoài lề
-materialize|v|become real|thành hiện thực
-maverick|n|independent thinker|người độc lập
-maxim|n|wise saying|châm ngôn
-meager|a|very small, not enough|ít ỏi
-meddle|v|interfere|can thiệp
-mediate|v|help reach agreement|hòa giải
-mediocre|a|only average|tầm thường
-menace|n|threat|mối đe dọa
-mercurial|a|changing suddenly|thất thường
-meticulous|a|very careful|tỉ mỉ
-meticulously|a|very carefully|một cách tỉ mỉ
-milestone|n|important stage|cột mốc
-mimic|v|copy|bắt chước
-minuscule|a|very tiny|bé xíu
-misconception|n|wrong idea|quan niệm sai
-misguided|a|based on wrong ideas|sai lầm
-misstep|n|mistake|bước đi sai
-mitigate|v|make less harmful|giảm thiểu
-mitigation|n|reducing harm|sự giảm thiểu
-mock|v|make fun of|chế giễu
-molten|a|melted, very hot|nóng chảy
-momentous|a|very important|trọng đại
-momentum|n|force of movement|đà
-monolithic|a|one large block|nguyên khối
-morale|n|group's spirit|tinh thần
-moratorium|n|temporary stop|lệnh tạm hoãn
-mundane|a|ordinary, dull|tầm thường
-myriad|n|very large number|vô số
-naive|a|too trusting|ngây thơ
-nascent|a|just starting|mới hình thành
-navigate|v|find a way through|định hướng
-naysayer|n|person who says no|người hay phản đối
-nefarious|a|evil, criminal|bất chính
-negate|v|cancel out|phủ nhận
-negligence|n|lack of care|sự cẩu thả
-negligible|a|too small to matter|không đáng kể
-nimble|a|quick, light|nhanh nhẹn
-nominal|a|in name only; tiny|trên danh nghĩa
-nostalgia|n|missing the past|nỗi hoài niệm
-notion|n|idea|khái niệm
-notoriously|a|famously, for bad|khét tiếng là
-notorious|a|known for bad things|khét tiếng
-novelty|n|something new|sự mới lạ
-nuance|n|small difference|sắc thái
-nuanced|a|with fine differences|nhiều sắc thái
-nullify|v|make have no effect|vô hiệu hóa
-obfuscate|v|make unclear|làm rối
-oblivious|a|not noticing|không hay biết
-obscure|a|not well known|ít được biết đến
-obsolete|a|out of date|lỗi thời
-obstinate|a|stubborn|ngoan cố
-obstruct|v|block|cản trở
-offset|v|balance out|bù đắp
-ominous|a|suggesting danger|đáng ngại
-ominously|a|in a threatening way|một cách đáng ngại
-onerous|a|heavy, difficult|nặng nề
-onset|n|start of something bad|sự khởi phát
-onslaught|n|strong attack|cuộc tấn công dữ dội
-onus|n|duty|trách nhiệm
-opaque|a|not clear|mờ đục, khó hiểu
-optimism|n|hope for good things|sự lạc quan
-optimistic|a|hopeful|lạc quan
-ordeal|n|painful experience|thử thách đau đớn
-orthodox|a|traditional, accepted|chính thống
-orthodoxy|n|accepted belief|quan điểm chính thống
-oscillate|v|swing back and forth|dao động
-ostensible|a|seeming, claimed|bề ngoài
-ostensibly|a|seeming to be|bề ngoài là
-ostracize|v|shut out of a group|tẩy chay
-oust|v|force out of power|lật đổ
-ouster|n|removal from power|sự phế truất
-outcry|n|public protest|sự phản đối
-outrageous|a|shocking, unfair|quá quắt
-overarching|a|covering everything|bao trùm
-overhaul|v|change completely|đại tu
-overly|a|too|quá mức
-oversee|v|supervise|giám sát
-overshadow|v|make less noticed|làm lu mờ
-overt|a|open, not hidden|công khai
-overwhelm|v|be too much for|làm choáng ngợp
-overwhelmingly|a|by a huge amount|áp đảo
-painstaking|a|very careful|công phu
-palpable|a|easily felt|có thể cảm nhận rõ
-panacea|n|cure for everything|thuốc chữa bách bệnh
-paradigm|n|model, way of thinking|mô hình tư duy
-paradox|n|true contradiction|nghịch lý
-paradoxically|a|against expectation|nghịch lý thay
-paralyze|v|make unable to move|làm tê liệt
-paramount|a|most important|tối quan trọng
-pariah|n|rejected person|kẻ bị ruồng bỏ
-parity|n|being equal|sự ngang bằng
-partisan|a|loyal to one side|mang tính đảng phái
-patronizing|a|acting superior|kẻ cả
-paucity|n|lack|sự thiếu thốn
-peculiar|a|strange|kỳ lạ
-penchant|n|strong liking|sở thích
-pending|a|not yet decided|đang chờ
-perceive|v|see, notice|nhận thấy
-perceptibly|a|enough to notice|đủ để nhận thấy
-perilous|a|dangerous|hiểm nghèo
-peripheral|a|at the edge|ngoại vi
-permeate|v|spread through|thấm vào
-pernicious|a|very harmful|độc hại
-perpetrator|n|person who did it|thủ phạm
-perpetual|a|never ending|vĩnh viễn
-perpetuate|v|make continue|duy trì
-perplexing|a|confusing|gây bối rối
-persevere|v|keep trying|kiên trì
-persistence|n|not giving up|sự kiên trì
-persistent|a|not stopping|dai dẳng
-persuade|v|make agree|thuyết phục
-persuasive|a|good at convincing|có sức thuyết phục
-pertinent|a|related, relevant|thích hợp
-pervasive|a|found everywhere|lan tràn
-pessimist|n|expects bad things|người bi quan
-pessimistic|a|expecting the worst|bi quan
-pinnacle|n|highest point|đỉnh cao
-pinpoint|v|find exactly|xác định chính xác
-pivotal|a|very important|then chốt
-placate|v|make less angry|xoa dịu
-plausible|a|seeming possible|hợp lý
-plausibly|a|in a believable way|một cách hợp lý
-plight|n|bad situation|cảnh ngộ
-plummet|v|fall fast|lao dốc
-plunge|v|fall suddenly|lao xuống
-poach|v|take workers; hunt|lôi kéo; săn trộm
-poignant|a|sad and touching|sâu sắc, xúc động
-polarize|v|split into two sides|phân cực
-ponder|v|think about|suy ngẫm
-posit|v|suggest as true|đưa ra giả định
-postulate|v|suggest as true|đưa ra giả định
-potent|a|powerful|mạnh mẽ
-pragmatic|a|practical|thực dụng
-precarious|a|not safe, unsteady|bấp bênh
-precede|v|come before|đi trước
-precedent|n|earlier example|tiền lệ
-precipitate|v|cause suddenly|gây ra đột ngột
-precipitous|a|very steep, sudden|dốc, đột ngột
-preclude|v|make impossible|ngăn ngừa
-precursor|n|thing before another|tiền thân
-predatory|a|using weaker people|săn mồi, trục lợi
-predecessor|n|the one before|người tiền nhiệm
-predicament|n|difficult situation|tình thế khó khăn
-predominantly|a|mostly|chủ yếu
-preemptive|a|done to prevent|phủ đầu
-prejudice|n|unfair opinion|định kiến
-preliminary|a|first, early|sơ bộ
-premature|a|too early|quá sớm
-prematurely|a|too early|quá sớm
-preposterous|a|completely silly|phi lý
-prerequisite|n|needed beforehand|điều kiện tiên quyết
-prescient|a|seeing the future|có tầm nhìn xa
-prestigious|a|highly respected|danh giá
-presumably|a|probably|có lẽ
-pretext|n|false reason|cái cớ
-prevail|v|win, be common|thắng thế
-prevalence|n|how common it is|mức độ phổ biến
-prevalent|a|common|phổ biến
-pristine|a|clean, untouched|nguyên sơ
-proclaim|v|announce publicly|tuyên bố
-procure|v|get, buy|mua sắm
-procurement|n|official buying|việc mua sắm
-prodigious|a|amazingly large|phi thường
-profound|a|very deep|sâu sắc
-profoundly|a|very deeply|một cách sâu sắc
-prohibitive|a|too expensive|quá đắt
-proliferate|v|spread quickly|sinh sôi nhanh
-proliferation|n|quick spread|sự gia tăng nhanh
-prolific|a|producing a lot|sáng tác nhiều
-prolong|v|make longer|kéo dài
-prominent|a|well known|nổi bật
-prone|a|likely to|dễ bị
-propagate|v|spread|lan truyền
-propensity|n|natural tendency|khuynh hướng
-proponent|n|supporter|người ủng hộ
-proprietary|a|owned by a company|độc quyền
-prosecute|v|take to court|truy tố
-protagonist|n|main character|nhân vật chính
-protracted|a|lasting too long|kéo dài
-provocative|a|causing a reaction|khiêu khích
-provocatively|a|to cause a reaction|một cách khiêu khích
-provoke|v|cause a reaction|khiêu khích
-prowess|n|great skill|năng lực
-prudent|a|careful, wise|thận trọng
-puerile|a|childish|trẻ con
-purport|v|claim to be|tự cho là
-purportedly|a|people claim|được cho là
-purview|n|area of control|phạm vi
-quandary|n|hard decision|tình thế khó xử
-quantify|v|measure in numbers|định lượng
-quash|v|stop, reject|dập tắt
-quell|v|calm, stop|dẹp yên
-quintessential|a|most typical|tinh túy, điển hình
-quirk|n|odd habit|nét kỳ quặc
-quirky|a|unusual, fun|lập dị
-ramification|n|further result|hệ lụy
-rampant|a|out of control|tràn lan
-rapport|n|good relationship|mối quan hệ tốt
-rationale|n|reason why|lý do căn bản
-rebuke|v|criticize sharply|khiển trách
-rebut|v|argue against|phản bác
-rebuttal|n|answer against|lời phản bác
-recede|v|move back|rút lui
-reciprocal|a|given both ways|có đi có lại
-reckless|a|careless, risky|liều lĩnh
-reckon|v|think, guess|cho rằng
-reckoning|n|time of judgment|thời điểm phán xét
-reconcile|v|make agree again|hòa giải
-reconnaissance|n|spying out an area|sự trinh sát
-recourse|n|way to get help|sự trông cậy
-rectify|v|correct|sửa chữa
-recursive|a|repeating on itself|đệ quy
-redundant|a|not needed|dư thừa
-refrain|v|stop oneself|kiềm chế
-refutation|n|proof it is wrong|sự bác bỏ
-refute|v|prove wrong|bác bỏ
-regress|v|go backward|thụt lùi
-reimburse|v|pay back|hoàn tiền
-reinforce|v|make stronger|củng cố
-reinstate|v|put back|phục hồi
-reiterate|v|say again|nhắc lại
-relentless|a|never stopping|không ngừng nghỉ
-relentlessly|a|without stopping|không ngừng nghỉ
-relic|n|old object|di tích
-relinquish|v|give up|từ bỏ
-reluctance|n|not wanting to|sự miễn cưỡng
-reluctant|a|not wanting to|miễn cưỡng
-reluctantly|a|without wanting to|một cách miễn cưỡng
-reminiscent|a|bringing to mind|gợi nhớ
-remorse|n|deep regret|sự hối hận
-renounce|v|give up officially|từ bỏ
-renowned|a|famous|nổi tiếng
-repeal|v|cancel a law|bãi bỏ
-repercussion|n|later bad effect|hậu quả
-replicate|v|copy, repeat|sao chép
-reprieve|n|short relief|sự tạm hoãn
-reprimand|v|criticize officially|khiển trách
-resemble|v|look like|giống với
-resentment|n|bitter anger|sự oán giận
-resilience|n|ability to recover|khả năng phục hồi
-resilient|a|recovering quickly|kiên cường
-respite|n|short rest|sự nghỉ ngơi ngắn
-restraint|n|self-control; limit|sự kiềm chế
-resurgence|n|coming back|sự trỗi dậy
-resurrect|v|bring back to life|làm sống lại
-retaliate|v|strike back|trả đũa
-retaliation|n|striking back|sự trả đũa
-reticent|a|not saying much|dè dặt
-retract|v|take back|rút lại
-retrospect|n|looking back|sự nhìn lại
-revamp|v|make new again|cải tiến
-revere|v|respect deeply|tôn kính
-revoke|v|cancel officially|thu hồi
-rhetoric|n|speech to persuade|lời lẽ hoa mỹ
-rife|a|very common|đầy rẫy
-rift|n|break in friendship|sự rạn nứt
-rigid|a|stiff, not flexible|cứng nhắc
-rigidity|n|stiffness|sự cứng nhắc
-rigor|n|great care|sự nghiêm ngặt
-rigorous|a|very careful, strict|nghiêm ngặt
-rigorously|a|very carefully|một cách nghiêm ngặt
-robust|a|strong|vững chắc
-rudimentary|a|basic|sơ đẳng
-ruthless|a|without mercy|tàn nhẫn
-safeguard|v|protect|bảo vệ
-salient|a|most important|nổi bật
-sanction|n|official punishment|lệnh trừng phạt
-sanity|n|healthy mind|sự tỉnh táo
-saturate|v|fill completely|làm bão hòa
-scapegoat|n|person blamed|vật tế thần
-scarce|a|hard to find|khan hiếm
-scarcity|n|lack, shortage|sự khan hiếm
-scathing|a|very critical|gay gắt
-scoff|v|laugh at|chế giễu
-scramble|v|rush|vội vã
-scrupulous|a|very careful, honest|kỹ lưỡng
-scrutinize|v|look at closely|xem xét kỹ
-scrutiny|n|close checking|sự xem xét kỹ
-seamless|a|smooth, no gaps|liền mạch
-seamlessly|a|smoothly|một cách liền mạch
-seethe|v|be very angry|sôi sục
-semblance|n|outward look|vẻ bề ngoài
-sentient|a|able to feel|có tri giác
-sever|v|cut off|cắt đứt
-severance|n|pay when losing a job|trợ cấp thôi việc
-severity|n|how serious it is|mức độ nghiêm trọng
-shady|a|not honest|mờ ám
-shrewd|a|clever, sharp|khôn ngoan
-shudder|v|shake with fear|rùng mình
-simulate|v|imitate, model|mô phỏng
-simulation|n|computer model|sự mô phỏng
-simultaneously|a|at the same time|đồng thời
-sinister|a|evil, threatening|nham hiểm
-skeptic|n|person who doubts|người hoài nghi
-skeptical|a|having doubts|hoài nghi
-skepticism|n|doubt|sự hoài nghi
-skirmish|n|small fight|cuộc đụng độ
-skyrocket|v|rise very fast|tăng vọt
-sluggish|a|slow|chậm chạp
-solace|n|comfort|niềm an ủi
-solicit|v|ask for|yêu cầu, kêu gọi
-sophisticated|a|advanced, complex|tinh vi
-sorely|a|very much|vô cùng
-sovereignty|n|power to rule itself|chủ quyền
-sparse|a|few, thinly spread|thưa thớt
-spearhead|v|lead|dẫn đầu
-speculate|v|guess|suy đoán
-speculation|n|guessing|sự suy đoán
-speculative|a|based on guessing|mang tính suy đoán
-sporadic|a|now and then|lác đác
-spurious|a|false|giả mạo
-spurn|v|reject|cự tuyệt
-squander|v|waste|lãng phí
-staggering|a|shockingly large|đáng kinh ngạc
-stagnant|a|not moving or growing|trì trệ
-stagnate|v|stop growing|trì trệ
-stagnation|n|lack of growth|sự trì trệ
-stalemate|n|no one can win|thế bế tắc
-stark|a|very clear, harsh|rõ rệt
-staunch|a|loyal, firm|trung thành
-staunchly|a|firmly|một cách kiên định
-steadfast|a|firm, loyal|kiên định
-stifle|v|hold back|kìm hãm
-stigma|n|public shame|sự kỳ thị
-stipend|n|small regular pay|tiền trợ cấp
-stipulate|v|state as a rule|quy định
-strenuous|a|needing much effort|vất vả
-stringent|a|very strict|nghiêm ngặt
-stymie|v|block|cản trở
-subjective|a|based on opinion|chủ quan
-submissive|a|obeying easily|dễ phục tùng
-subpoena|n|order to go to court|trát hầu tòa
-subsequent|a|later, following|tiếp theo
-subsequently|a|afterward|sau đó
-subside|v|become less|lắng xuống
-subsidize|v|help pay for|trợ cấp
-subsidy|n|government money|tiền trợ cấp
-substantiate|v|prove|chứng minh
-substantial|a|large|đáng kể
-substantially|a|by a large amount|một cách đáng kể
-subtle|a|not obvious|tinh tế
-subtlety|n|small, fine detail|sự tinh tế
-subvert|v|weaken from inside|lật đổ
-succinct|a|short and clear|ngắn gọn
-succumb|v|give in|khuất phục
-superficial|a|only on the surface|hời hợt
-superfluous|a|not needed|thừa
-supersede|v|replace|thay thế
-supplant|v|replace|thay thế
-suppress|v|hold down, stop|đàn áp
-suppression|n|holding down|sự đàn áp
-supremacy|n|being the strongest|uy thế tối cao
-surge|v|rise suddenly|tăng vọt
-surmise|v|guess|phỏng đoán
-surmount|v|overcome|vượt qua
-surpass|v|do better than|vượt qua
-surreal|a|like a strange dream|siêu thực
-surreptitiously|a|secretly|một cách lén lút
-surveillance|n|close watching|sự giám sát
-susceptible|a|easily affected|dễ bị ảnh hưởng
-swath|n|large area|dải rộng
-sweeping|a|affecting many things|sâu rộng
-syllogism|n|logical argument|tam đoạn luận
-synthesis|n|mix of parts|sự tổng hợp
-synthesize|v|combine|tổng hợp
-systemic|a|in the whole system|mang tính hệ thống
-taboo|n|forbidden topic|điều cấm kỵ
-tacit|a|understood, not said|ngầm hiểu
-tangible|a|real, touchable|hữu hình
-tantamount|a|equal in effect|tương đương
-tedious|a|long and boring|tẻ nhạt
-temporal|a|about time|thuộc thời gian
-tenacious|a|not giving up|kiên trì
-tenet|n|basic belief|nguyên lý
-tentative|a|not certain yet|chưa chắc chắn
-tentatively|a|not certainly yet|một cách dè dặt
-tenuous|a|weak, thin|mong manh
-tenure|n|time in a job|nhiệm kỳ
-thorny|a|difficult|gai góc
-threshold|n|point where it starts|ngưỡng
-thrive|v|do very well|phát triển mạnh
-throttle|v|limit the flow|bóp nghẹt
-thwart|v|stop a plan|cản phá
-timid|a|shy, not brave|nhút nhát
-tirade|n|long angry speech|bài đả kích
-tout|v|praise to sell|quảng cáo rùm beng
-tractable|a|possible to solve|dễ xử lý
-traction|n|growing support|sức kéo, sự ủng hộ
-trajectory|n|path|quỹ đạo
-tranche|n|one part of money|đợt giải ngân
-transcend|v|go beyond|vượt lên trên
-transgression|n|breaking of a rule|sự vi phạm
-transient|a|lasting a short time|thoáng qua
-tremor|n|small shaking|sự rung chuyển
-trepidation|n|fear, worry|sự lo sợ
-trivial|a|not important|tầm thường
-truce|n|agreement to stop war|sự ngừng bắn
-tumult|n|noise and confusion|sự náo động
-tumultuous|a|noisy, full of change|đầy biến động
-turbulent|a|full of sudden change|hỗn loạn
-turmoil|n|confusion, trouble|tình trạng hỗn loạn
-tweak|v|change slightly|tinh chỉnh
-tyranny|n|cruel rule|sự chuyên chế
-ubiquitous|a|found everywhere|có mặt khắp nơi
-ultimatum|n|final demand|tối hậu thư
-unanimous|a|with all agreeing|nhất trí
-unanimously|a|with all agreeing|một cách nhất trí
-unassuming|a|modest|khiêm tốn
-uncanny|a|strange, eerie|kỳ lạ
-underlie|v|be the cause of|là nền tảng của
-undermine|v|weaken|làm suy yếu
-underpin|v|support, hold up|làm nền tảng
-underscore|v|stress, show clearly|nhấn mạnh
-undisclosed|a|kept secret|không tiết lộ
-unequivocal|a|completely clear|dứt khoát
-unfathomable|a|impossible to grasp|không thể hiểu nổi
-unfold|v|develop, happen|diễn ra
-unfounded|a|without proof|vô căn cứ
-unleash|v|let loose|giải phóng
-unnerve|v|make nervous|làm mất bình tĩnh
-unprecedented|a|never seen before|chưa từng có
-unravel|v|come apart; solve|gỡ rối
-unrest|n|public anger, protest|tình trạng bất ổn
-unruly|a|hard to control|ngang ngược
-unscathed|a|not hurt|bình an vô sự
-unsettle|v|make worried|làm bất an
-unveil|v|show for the first time|công bố
-unwarranted|a|not deserved|không chính đáng
-unwavering|a|firm, never changing|kiên định
-unwieldy|a|hard to handle|cồng kềnh
-unwitting|a|not knowing|không cố ý
-unwittingly|a|without knowing|một cách vô tình
-upend|v|turn upside down|đảo lộn
-upheaval|n|big, sudden change|biến động lớn
-uproot|v|force from home|nhổ bật gốc
-utilitarian|a|useful, practical|thực dụng
-utopian|a|too perfect to be real|không tưởng
-vague|a|not clear|mơ hồ
-vaguely|a|not clearly|một cách mơ hồ
-validate|v|prove correct|xác nhận
-vandalize|v|damage on purpose|phá hoại
-vehement|a|strong, angry|kịch liệt
-vehemently|a|strongly, angrily|một cách kịch liệt
-venerable|a|old and respected|đáng kính
-verbose|a|using too many words|dài dòng
-verify|v|check it is true|xác minh
-viable|a|able to work|khả thi
-viability|n|ability to succeed|tính khả thi
-vicious|a|cruel, violent|tàn ác
-vigilant|a|watchful|cảnh giác
-vigorous|a|strong, active|mạnh mẽ
-vigorously|a|with much energy|một cách mạnh mẽ
-vilify|v|say bad things about|bôi nhọ
-vindicate|v|prove was right|minh oan
-virulent|a|very harmful|độc hại
-visceral|a|from deep feeling|theo bản năng
-vitriol|n|cruel, bitter words|lời lẽ cay độc
-volatile|a|changing suddenly|biến động
-volatility|n|sudden changes|sự biến động
-vow|v|promise strongly|thề
-vulnerability|n|weak point|điểm yếu
-vulnerable|a|easily hurt|dễ bị tổn thương
-wane|v|become weaker|suy yếu
-wary|a|careful, not trusting|cảnh giác
-whimsical|a|playful, unusual|kỳ quặc, vui tươi
-whimsy|n|playful humor|sự ngộ nghĩnh
-wield|v|hold and use|nắm giữ, sử dụng
-withhold|v|refuse to give|giữ lại
-withstand|v|survive, resist|chịu đựng
-woe|n|trouble, sadness|nỗi khổ
-wreckage|n|broken remains|mảnh vỡ
-writhe|v|twist in pain|quằn quại
-yearn|v|want very much|khao khát
-zealous|a|very eager|cuồng nhiệt
-zeitgeist|n|spirit of the time|tinh thần thời đại
-zenith|n|highest point|đỉnh cao
+# word | kind (n noun, v verb, a other) | simple English
+abhorrent|a|hateful
+abolish|v|end officially
+abrupt|a|sudden
+abruptly|a|suddenly
+absurd|a|ridiculous
+abundance|n|large amount
+abundant|a|more than enough
+abysmal|a|very bad
+abyss|n|very deep hole
+accelerate|v|speed up
+acclaimed|a|highly praised
+accomplice|n|helper in crime
+accountability|n|taking responsibility
+accrue|v|build up
+accumulate|v|collect slowly
+accumulation|n|build-up
+accusation|n|claim of wrongdoing
+acquisition|n|buying, getting
+acrimonious|a|angry and bitter
+adhere|v|stick to
+adjacent|a|next to
+advent|n|arrival
+adversary|n|enemy, opponent
+adverse|a|harmful
+advocacy|n|public support
+affluent|a|rich
+aftermath|n|time after an event
+akin|a|similar
+alienate|v|push away
+align|v|bring into line
+alignment|n|being in line
+allegation|n|claim without proof
+allege|v|claim without proof
+allegedly|a|people claim
+alleviate|v|make less bad
+allocate|v|give out, set aside
+allocation|n|share given out
+allure|n|attraction
+aloof|a|cold, distant
+altruism|n|caring for others
+ambiguity|n|unclear meaning
+ambiguous|a|not clear
+ambition|n|strong wish
+amend|v|change, correct
+amid|a|during, among
+ample|a|more than enough
+amplify|v|make stronger
+analogous|a|similar
+analogy|n|comparison
+ancestral|a|from past family
+anecdote|n|short true story
+annotate|v|add notes to
+anomaly|n|something unusual
+anonymity|n|hidden identity
+anonymous|a|name not known
+antagonistic|a|unfriendly
+anticipate|v|expect
+antiquated|a|very old-fashioned
+apathy|n|lack of interest
+aphorism|n|short wise saying
+aplomb|n|calm confidence
+apparatus|n|equipment
+apprehensive|a|worried
+arbitrarily|a|without a reason
+arbitrary|a|without a reason
+arduous|a|very hard, tiring
+articulate|v|express clearly
+ascertain|v|find out
+aspiration|n|hope, goal
+aspire|v|hope to become
+assassination|n|political murder
+assertion|n|strong statement
+astonishing|a|very surprising
+astounding|a|very surprising
+astute|a|clever, sharp
+astutely|a|cleverly
+atrocity|n|very cruel act
+attain|v|reach, achieve
+attrition|n|slow loss
+audacious|a|very bold
+augment|v|add to, increase
+auspicious|a|promising
+austere|a|plain, strict
+austerity|n|cutting spending
+authoritarian|a|demanding obedience
+autonomous|a|self-running
+autonomy|n|self-rule
+avert|v|prevent
+backlash|n|angry reaction
+baffle|v|confuse fully
+barrage|n|heavy attack
+bedrock|n|solid base
+belated|a|late
+beleaguered|a|in deep trouble
+belittle|v|make seem small
+benchmark|n|standard to compare
+benevolent|a|kind
+benign|a|harmless
+bewildering|a|very confusing
+bias|n|unfair preference
+biased|a|unfair, one-sided
+bifurcate|v|split in two
+bilateral|a|between two sides
+blatant|a|openly bad
+bleak|a|without hope
+blithely|a|without worrying
+blockade|n|blocking of a place
+bolster|v|support, strengthen
+boon|n|big help
+bottleneck|n|point of slowdown
+brazen|a|bold, shameless
+breach|n|break of rule or wall
+breakthrough|n|big discovery
+brevity|n|being short
+brink|n|edge
+brisk|a|quick, active
+broaden|v|make wider
+burgeoning|a|growing fast
+buoyant|a|cheerful, rising
+bureaucracy|n|slow official system
+bypass|v|go around
+candid|a|honest, open
+candor|n|honesty
+capitulate|v|give in
+captivate|v|hold attention
+cardiac|a|of the heart
+cardiologist|n|heart doctor
+casualty|n|person hurt or killed
+catalyst|n|cause of change
+catastrophe|n|terrible disaster
+catastrophic|a|extremely harmful
+categorically|a|completely, firmly
+causal|a|about causes
+caveat|n|warning, limit
+censor|v|remove banned parts
+censorship|n|banning of content
+chaotic|a|without order
+circumspect|a|careful
+circumvent|v|find a way around
+clandestine|a|secret
+clarity|n|clearness
+clout|n|influence
+coalesce|v|come together
+coerce|v|force
+coercion|n|use of force
+cognition|n|thinking
+cognitive|a|about thinking
+coherent|a|clear, logical
+cohesion|n|sticking together
+cohort|n|group studied
+coincide|v|happen together
+collateral|n|property as guarantee
+collude|v|plot secretly
+collusion|n|secret cooperation
+commemorate|v|honor, remember
+commensurate|a|equal in size
+commonality|n|shared feature
+compel|v|force
+compelling|a|very convincing
+complacency|n|being too relaxed
+complacent|a|too relaxed
+complicit|a|sharing the guilt
+complicity|n|sharing the guilt
+comprehensive|a|complete
+comprise|v|be made up of
+concede|v|admit
+conceivable|a|possible to imagine
+concoct|v|make up, mix
+concurrently|a|at the same time
+condemn|v|strongly criticize
+condemnation|n|strong criticism
+condescending|a|acting superior
+confiscate|v|take away officially
+conflate|v|mix up, treat as one
+conform|v|follow the rules
+confound|v|confuse
+confront|v|face, challenge
+conglomerate|n|very large company
+conjecture|n|unproven idea
+connotation|n|suggested meaning
+consensus|n|general agreement
+consequential|a|important
+consortium|n|group of companies
+conspicuous|a|easy to notice
+constituent|n|voter; part
+constrain|v|limit
+constraint|n|limit
+contemplate|v|think about deeply
+contempt|n|lack of respect
+contend|v|claim, compete
+contentious|a|causing argument
+contingent|a|depending on
+contradictory|a|saying the opposite
+contrive|v|plan cleverly
+controversial|a|causing argument
+convene|v|call a meeting
+convoluted|a|too complicated
+copious|a|plentiful
+corroborate|v|support with proof
+counterintuitive|a|not as you'd expect
+counterpart|n|matching person
+counterproductive|a|having a bad effect
+covert|a|secret
+crackdown|n|strict action
+credence|n|belief
+credibility|n|being trusted
+credible|a|believable
+criterion|n|standard for judging
+criteria|a|standards for judging
+crucial|a|very important
+crucially|a|most importantly
+culminate|v|end at a high point
+culprit|n|guilty one, cause
+cumbersome|a|slow and awkward
+curb|v|limit
+curtail|v|cut short
+cynical|a|distrusting people
+cynicism|n|distrust of people
+dabble|v|try a little
+daunting|a|scary, very hard
+dearth|n|lack
+debacle|n|total failure
+debilitating|a|making very weak
+debunk|v|prove false
+decipher|v|work out the meaning
+decisive|a|settling the matter
+decouple|v|separate
+decry|v|criticize openly
+deem|v|consider
+defective|a|faulty
+defer|v|delay
+defiance|n|open refusal to obey
+defiant|a|refusing to obey
+deficiency|n|lack of something
+deficit|n|shortage of money
+definitive|a|final, certain
+deflect|v|turn aside
+defunct|a|no longer existing
+defy|v|refuse to obey
+degenerate|v|get worse
+deign|v|agree unwillingly
+delegation|n|group of officials
+deliberately|a|on purpose
+delineate|v|describe clearly
+delude|v|trick, fool
+delusion|n|false belief
+demise|n|end, death
+demographic|a|about population
+denizen|n|person living there
+denounce|v|criticize openly
+deplete|v|use up
+deplorable|a|very bad
+deploy|v|put into use
+deployment|n|putting into use
+deprive|v|take away from
+derail|v|cause to fail
+deride|v|laugh at
+derive|v|get from
+derogatory|a|insulting
+despair|n|loss of hope
+destabilize|v|make unsteady
+destine|v|set by fate
+detain|v|hold in custody
+deter|v|discourage
+deteriorate|v|get worse
+deterrent|n|thing that stops people
+detrimental|a|harmful
+devastate|v|destroy
+deviate|v|move away from
+deviation|n|difference from normal
+devise|v|invent, plan
+devoid|a|completely without
+dialect|n|local form of language
+dichotomy|n|split into two
+dilemma|n|hard choice
+diligent|a|hard-working
+diminish|v|make or get smaller
+disarmament|n|giving up weapons
+discard|v|throw away
+discern|v|notice, see
+disclose|v|make known
+disclosure|n|making facts known
+discourse|n|serious discussion
+discredit|v|damage trust in
+discreet|a|careful, private
+discrepancy|n|difference, mismatch
+discrete|a|separate
+disdain|n|lack of respect
+disgruntled|a|unhappy, annoyed
+disingenuous|a|not sincere
+disinformation|n|false news on purpose
+dismal|a|very bad, sad
+dismantle|v|take apart
+dismissal|n|firing; rejection
+disparity|n|unfair difference
+dispel|v|make go away
+displace|v|force out
+disproof|n|proof it is false
+disprove|v|prove false
+disproportionate|a|too large or small
+disproportionately|a|more than is fair
+disrupt|v|disturb, interrupt
+disruption|n|disturbance
+disruptive|a|causing big change
+dissect|v|study in detail
+disseminate|v|spread
+dissent|n|disagreement
+dissident|n|government critic
+dissuade|v|persuade not to
+distill|v|take the main part
+distort|v|twist, change
+distortion|n|twisting of truth
+diverge|v|go separate ways
+divergence|n|growing difference
+divisive|a|causing disagreement
+dormant|a|not active now
+dread|n|great fear
+dubious|a|doubtful
+durable|a|lasting long
+dwindle|v|get smaller
+eavesdrop|v|listen secretly
+eclipse|v|do better than
+edict|n|official order
+edifice|n|large building
+efficacy|n|how well it works
+egregious|a|extremely bad
+elaborate|a|detailed, complex
+elated|a|very happy
+elicit|v|draw out
+eligibility|n|right to take part
+eligible|a|allowed, qualified
+elixir|n|magic drink
+eloquent|a|speaking well
+elude|v|escape from
+elusive|a|hard to find
+emanate|v|come from
+emancipation|n|being set free
+embark|v|begin
+embed|v|fix inside
+embellish|v|add details
+embody|v|represent
+embroil|v|pull into trouble
+emerge|v|appear, come out
+emergence|n|first appearance
+emphatic|a|strong and clear
+empirical|a|based on testing
+emulate|v|copy, imitate
+encompass|v|include
+encroach|v|slowly take over
+endeavor|n|serious effort
+endemic|a|common in one place
+endorse|v|support publicly
+endorsement|n|public support
+endure|v|last; suffer
+enigma|n|mystery
+enigmatic|a|mysterious
+enlist|v|get help from
+enormously|a|very much
+enshrine|v|protect by law
+ensue|v|follow, result
+entail|v|involve
+entangle|v|catch in a knot
+entanglement|n|being tied together
+entice|v|attract, tempt
+entrench|v|fix firmly
+enumerate|v|list one by one
+envision|v|imagine
+ephemeral|a|lasting a short time
+epistemic|a|about knowledge
+epitome|n|perfect example
+equilibrium|n|balance
+equitable|a|fair
+equivalence|n|being equal
+eradicate|v|remove completely
+erode|v|wear away
+erosion|n|slow wearing away
+erratic|a|not regular
+erroneous|a|wrong
+escalate|v|get more serious
+escalation|n|getting more serious
+eschew|v|avoid on purpose
+espouse|v|support an idea
+ethos|n|shared beliefs
+euphemism|n|softer word
+euphemistically|a|in softer words
+evade|v|avoid, escape
+evasion|n|avoiding a duty
+evict|v|force out of a home
+evoke|v|bring to mind
+exacerbate|v|make worse
+exasperate|v|annoy greatly
+exclusion|n|leaving out
+exempt|a|free from a rule
+exemption|n|freedom from a rule
+exert|v|use, apply
+exhaustive|a|complete, thorough
+exhilarating|a|very exciting
+exodus|n|many people leaving
+exonerate|v|clear of blame
+exorbitant|a|much too high
+expedite|v|speed up
+explicit|a|clear, direct
+explicitly|a|clearly, directly
+exponentially|a|faster and faster
+extort|v|get by threats
+extortion|n|getting money by threats
+extravagant|a|costing too much
+exuberant|a|full of energy
+fabricate|v|make up, invent
+facet|n|side, part
+facilitate|v|make easier
+faction|n|group within a group
+fallacy|n|false idea
+fallout|n|bad results
+falter|v|become weaker
+fanfare|n|loud celebration
+fathom|v|understand
+feasibility|n|chance it can be done
+feasible|a|possible to do
+ferocious|a|fierce, violent
+fervent|a|with strong feeling
+fervor|n|strong feeling
+feud|n|long quarrel
+fiasco|n|total failure
+fickle|a|changing often
+fiercely|a|very strongly
+finite|a|limited
+fixation|n|too much interest
+flagrant|a|openly wrong
+flagship|n|best, main one
+flaw|n|weak point, mistake
+flawless|a|perfect
+flawlessly|a|perfectly
+fledgling|a|new, not experienced
+flimsy|a|weak, thin
+flounder|v|struggle
+flourish|v|grow well
+fluctuate|v|go up and down
+fluctuation|n|going up and down
+flurry|n|sudden activity
+foment|v|stir up trouble
+foothold|n|secure position
+foray|n|first attempt
+foreboding|n|feeling of danger
+foreseeable|a|possible to predict
+forge|v|create with effort
+formidable|a|strong, impressive
+formulate|v|develop, put in words
+forthcoming|a|coming soon
+fortify|v|make stronger
+fortuitous|a|lucky, by chance
+fracas|n|noisy fight
+fragile|a|easily broken
+frantic|a|hurried, panicked
+frantically|a|in a panicked hurry
+fraught|a|full of problems
+frenetic|a|fast, uncontrolled
+frenzy|n|wild excitement
+friction|n|conflict; rubbing
+frisson|n|small thrill
+frivolous|a|not serious
+frugal|a|careful with money
+furor|n|public anger
+futile|a|useless
+galvanize|v|push into action
+gargantuan|a|huge
+garner|v|collect, win
+generalize|v|apply broadly
+gimmick|n|trick for attention
+glean|v|learn bit by bit
+gleefully|a|very happily
+grapple|v|struggle with
+grassroots|a|from ordinary people
+gratuitous|a|not needed
+grievance|n|complaint
+grudge|n|old anger
+grueling|a|very tiring
+guardrail|n|safety limit
+guise|n|false appearance
+gullible|a|easily tricked
+haggle|v|argue over price
+halt|v|stop
+hallmark|n|typical feature
+hamper|v|make difficult
+haphazard|a|without a plan
+harness|v|control and use
+hasten|v|make faster
+haunt|v|keep troubling
+havoc|n|great damage
+hazardous|a|dangerous
+hefty|a|large, heavy
+hegemony|n|control over others
+heighten|v|increase
+heresy|n|forbidden belief
+heterogeneous|a|of mixed kinds
+hiatus|n|break, pause
+hinder|v|make difficult
+hindrance|n|thing in the way
+hindsight|n|looking back
+hoard|v|collect and keep
+hoax|n|trick, false story
+homogeneous|a|all the same kind
+hubris|n|too much pride
+hypocrisy|n|not doing as you say
+hypothesis|n|idea to test
+hypothesize|v|suggest an idea
+hypothetical|a|imagined
+ideology|n|system of beliefs
+idiosyncratic|a|unusual, personal
+illicit|a|illegal
+illuminate|v|light up, explain
+illuminating|a|helping understand
+illusion|n|false picture
+immense|a|very large
+immensely|a|very much
+immerse|v|put deep into
+imminent|a|about to happen
+immutable|a|never changing
+impair|v|damage, weaken
+impairment|n|loss of ability
+impart|v|give, pass on
+impartial|a|fair, not biased
+impasse|n|no way forward
+impeccable|a|perfect
+impede|v|slow down, block
+impediment|n|thing in the way
+impending|a|coming soon
+impenetrable|a|impossible to enter
+imperative|a|necessary, urgent
+impetus|n|driving force
+implausible|a|hard to believe
+implement|v|put into action
+implicate|v|show was involved
+implication|n|possible result
+implicit|a|not said directly
+implicitly|a|without saying it
+imply|v|suggest
+impose|v|force on people
+improbable|a|not likely
+impromptu|a|not planned
+impulse|n|sudden wish
+inadvertent|a|not on purpose
+inadvertently|a|by accident
+inane|a|silly
+incendiary|a|causing anger or fire
+incentive|n|reason to do it
+inception|n|beginning
+incessant|a|never stopping
+incidence|n|how often it happens
+incoherent|a|not making sense
+incomprehensible|a|cannot be understood
+inconsequential|a|not important
+incremental|a|step by step
+incumbent|n|current office holder
+incur|v|bring on oneself
+indefinitely|a|with no end set
+indictment|n|formal charge
+indifference|n|not caring
+indifferent|a|not caring
+indigenous|a|native
+indignant|a|angry at unfairness
+indignantly|a|angrily
+indignity|n|loss of respect
+indispensable|a|completely necessary
+indisputable|a|certainly true
+indistinguishable|a|exactly alike
+induce|v|cause
+ineffable|a|beyond words
+inept|a|without skill
+inertia|n|not wanting to change
+inevitability|n|being sure to happen
+inevitable|a|sure to happen
+inevitably|a|as is sure to happen
+inexorable|a|impossible to stop
+infamous|a|known for bad things
+infer|v|work out from facts
+inference|n|conclusion from facts
+infiltrate|v|enter secretly
+inflict|v|cause harm
+influx|n|large arrival
+infringe|v|break a rule or right
+infringement|n|breaking a right
+ingenious|a|very clever
+ingenuity|n|clever thinking
+inherent|a|natural, built in
+inherently|a|by its nature
+inhibit|v|hold back, slow
+innate|a|there from birth
+innocuous|a|harmless
+inquiry|n|investigation
+insatiable|a|never satisfied
+inscrutable|a|hard to understand
+insidious|a|slowly harmful
+insinuate|v|suggest something bad
+insistence|n|refusing to give up
+insolvent|a|unable to pay debts
+instigate|v|cause to start
+instill|v|teach slowly
+insular|a|closed to outsiders
+insurgent|n|rebel fighter
+insurmountable|a|impossible to beat
+intangible|a|not able to be touched
+interlocutor|n|person talked with
+interloper|n|unwanted person
+intermittent|a|stopping and starting
+intertwine|v|join closely
+intimidate|v|frighten
+intractable|a|very hard to solve
+intricate|a|with many details
+intrigue|v|interest greatly
+intrinsic|a|natural, built in
+intrinsically|a|by its nature
+intrusive|a|entering unwanted
+intuition|n|knowing by feeling
+intuitive|a|easy to understand
+inundate|v|flood
+invariably|a|always
+invincible|a|unbeatable
+invoke|v|call on, use
+irate|a|very angry
+ironically|a|opposite to expected
+irreversible|a|cannot be undone
+jeopardize|v|put in danger
+jeopardy|n|danger
+judicious|a|wise, careful
+juxtapose|v|put side by side
+juxtaposition|n|placing side by side
+keen|a|very interested
+kinship|n|family tie
+lackluster|a|dull, weak
+lament|v|express sadness
+landmark|a|very important
+languish|v|stay in a bad state
+latent|a|hidden, not active
+laudable|a|deserving praise
+launder|v|hide illegal money
+lavish|a|rich, expensive
+layoff|n|job cut
+legitimacy|n|being lawful, accepted
+legitimate|a|lawful, reasonable
+lenient|a|not strict
+lethal|a|deadly
+lethargic|a|without energy
+leverage|v|use for advantage
+lifeline|n|vital help
+likelihood|n|chance, probability
+liken|v|compare to
+linger|v|stay a long time
+litigation|n|court case
+loom|v|come near as a threat
+loophole|n|gap in the law
+lucid|a|clear
+lucrative|a|making much money
+ludicrous|a|ridiculous
+lure|v|attract, tempt
+lurk|v|wait hidden
+magnitude|n|size, importance
+malevolent|a|wanting to do harm
+malicious|a|meant to harm
+maliciously|a|in order to harm
+malign|v|say bad things about
+manageable|a|possible to handle
+mandatory|a|required
+manifest|v|show clearly
+manifestation|n|sign, clear example
+manipulate|v|control cleverly
+manipulation|n|clever control
+marginal|a|very small
+marginalize|v|treat as unimportant
+materialize|v|become real
+maverick|n|independent thinker
+maxim|n|wise saying
+meager|a|very small, not enough
+meddle|v|interfere
+mediate|v|help reach agreement
+mediocre|a|only average
+menace|n|threat
+mercurial|a|changing suddenly
+meticulous|a|very careful
+meticulously|a|very carefully
+milestone|n|important stage
+mimic|v|copy
+minuscule|a|very tiny
+misconception|n|wrong idea
+misguided|a|based on wrong ideas
+misstep|n|mistake
+mitigate|v|make less harmful
+mitigation|n|reducing harm
+mock|v|make fun of
+molten|a|melted, very hot
+momentous|a|very important
+momentum|n|force of movement
+monolithic|a|one large block
+morale|n|group's spirit
+moratorium|n|temporary stop
+mundane|a|ordinary, dull
+myriad|n|very large number
+naive|a|too trusting
+nascent|a|just starting
+navigate|v|find a way through
+naysayer|n|person who says no
+nefarious|a|evil, criminal
+negate|v|cancel out
+negligence|n|lack of care
+negligible|a|too small to matter
+nimble|a|quick, light
+nominal|a|in name only; tiny
+nostalgia|n|missing the past
+notion|n|idea
+notoriously|a|famously, for bad
+notorious|a|known for bad things
+novelty|n|something new
+nuance|n|small difference
+nuanced|a|with fine differences
+nullify|v|make have no effect
+obfuscate|v|make unclear
+oblivious|a|not noticing
+obscure|a|not well known
+obsolete|a|out of date
+obstinate|a|stubborn
+obstruct|v|block
+offset|v|balance out
+ominous|a|suggesting danger
+ominously|a|in a threatening way
+onerous|a|heavy, difficult
+onset|n|start of something bad
+onslaught|n|strong attack
+onus|n|duty
+opaque|a|not clear
+optimism|n|hope for good things
+optimistic|a|hopeful
+ordeal|n|painful experience
+orthodox|a|traditional, accepted
+orthodoxy|n|accepted belief
+oscillate|v|swing back and forth
+ostensible|a|seeming, claimed
+ostensibly|a|seeming to be
+ostracize|v|shut out of a group
+oust|v|force out of power
+ouster|n|removal from power
+outcry|n|public protest
+outrageous|a|shocking, unfair
+overarching|a|covering everything
+overhaul|v|change completely
+overly|a|too
+oversee|v|supervise
+overshadow|v|make less noticed
+overt|a|open, not hidden
+overwhelm|v|be too much for
+overwhelmingly|a|by a huge amount
+painstaking|a|very careful
+palpable|a|easily felt
+panacea|n|cure for everything
+paradigm|n|model, way of thinking
+paradox|n|true contradiction
+paradoxically|a|against expectation
+paralyze|v|make unable to move
+paramount|a|most important
+pariah|n|rejected person
+parity|n|being equal
+partisan|a|loyal to one side
+patronizing|a|acting superior
+paucity|n|lack
+peculiar|a|strange
+penchant|n|strong liking
+pending|a|not yet decided
+perceive|v|see, notice
+perceptibly|a|enough to notice
+perilous|a|dangerous
+peripheral|a|at the edge
+permeate|v|spread through
+pernicious|a|very harmful
+perpetrator|n|person who did it
+perpetual|a|never ending
+perpetuate|v|make continue
+perplexing|a|confusing
+persevere|v|keep trying
+persistence|n|not giving up
+persistent|a|not stopping
+persuade|v|make agree
+persuasive|a|good at convincing
+pertinent|a|related, relevant
+pervasive|a|found everywhere
+pessimist|n|expects bad things
+pessimistic|a|expecting the worst
+pinnacle|n|highest point
+pinpoint|v|find exactly
+pivotal|a|very important
+placate|v|make less angry
+plausible|a|seeming possible
+plausibly|a|in a believable way
+plight|n|bad situation
+plummet|v|fall fast
+plunge|v|fall suddenly
+poach|v|take workers; hunt
+poignant|a|sad and touching
+polarize|v|split into two sides
+ponder|v|think about
+posit|v|suggest as true
+postulate|v|suggest as true
+potent|a|powerful
+pragmatic|a|practical
+precarious|a|not safe, unsteady
+precede|v|come before
+precedent|n|earlier example
+precipitate|v|cause suddenly
+precipitous|a|very steep, sudden
+preclude|v|make impossible
+precursor|n|thing before another
+predatory|a|using weaker people
+predecessor|n|the one before
+predicament|n|difficult situation
+predominantly|a|mostly
+preemptive|a|done to prevent
+prejudice|n|unfair opinion
+preliminary|a|first, early
+premature|a|too early
+prematurely|a|too early
+preposterous|a|completely silly
+prerequisite|n|needed beforehand
+prescient|a|seeing the future
+prestigious|a|highly respected
+presumably|a|probably
+pretext|n|false reason
+prevail|v|win, be common
+prevalence|n|how common it is
+prevalent|a|common
+pristine|a|clean, untouched
+proclaim|v|announce publicly
+procure|v|get, buy
+procurement|n|official buying
+prodigious|a|amazingly large
+profound|a|very deep
+profoundly|a|very deeply
+prohibitive|a|too expensive
+proliferate|v|spread quickly
+proliferation|n|quick spread
+prolific|a|producing a lot
+prolong|v|make longer
+prominent|a|well known
+prone|a|likely to
+propagate|v|spread
+propensity|n|natural tendency
+proponent|n|supporter
+proprietary|a|owned by a company
+prosecute|v|take to court
+protagonist|n|main character
+protracted|a|lasting too long
+provocative|a|causing a reaction
+provocatively|a|to cause a reaction
+provoke|v|cause a reaction
+prowess|n|great skill
+prudent|a|careful, wise
+puerile|a|childish
+purport|v|claim to be
+purportedly|a|people claim
+purview|n|area of control
+quandary|n|hard decision
+quantify|v|measure in numbers
+quash|v|stop, reject
+quell|v|calm, stop
+quintessential|a|most typical
+quirk|n|odd habit
+quirky|a|unusual, fun
+ramification|n|further result
+rampant|a|out of control
+rapport|n|good relationship
+rationale|n|reason why
+rebuke|v|criticize sharply
+rebut|v|argue against
+rebuttal|n|answer against
+recede|v|move back
+reciprocal|a|given both ways
+reckless|a|careless, risky
+reckon|v|think, guess
+reckoning|n|time of judgment
+reconcile|v|make agree again
+reconnaissance|n|spying out an area
+recourse|n|way to get help
+rectify|v|correct
+recursive|a|repeating on itself
+redundant|a|not needed
+refrain|v|stop oneself
+refutation|n|proof it is wrong
+refute|v|prove wrong
+regress|v|go backward
+reimburse|v|pay back
+reinforce|v|make stronger
+reinstate|v|put back
+reiterate|v|say again
+relentless|a|never stopping
+relentlessly|a|without stopping
+relic|n|old object
+relinquish|v|give up
+reluctance|n|not wanting to
+reluctant|a|not wanting to
+reluctantly|a|without wanting to
+reminiscent|a|bringing to mind
+remorse|n|deep regret
+renounce|v|give up officially
+renowned|a|famous
+repeal|v|cancel a law
+repercussion|n|later bad effect
+replicate|v|copy, repeat
+reprieve|n|short relief
+reprimand|v|criticize officially
+resemble|v|look like
+resentment|n|bitter anger
+resilience|n|ability to recover
+resilient|a|recovering quickly
+respite|n|short rest
+restraint|n|self-control; limit
+resurgence|n|coming back
+resurrect|v|bring back to life
+retaliate|v|strike back
+retaliation|n|striking back
+reticent|a|not saying much
+retract|v|take back
+retrospect|n|looking back
+revamp|v|make new again
+revere|v|respect deeply
+revoke|v|cancel officially
+rhetoric|n|speech to persuade
+rife|a|very common
+rift|n|break in friendship
+rigid|a|stiff, not flexible
+rigidity|n|stiffness
+rigor|n|great care
+rigorous|a|very careful, strict
+rigorously|a|very carefully
+robust|a|strong
+rudimentary|a|basic
+ruthless|a|without mercy
+safeguard|v|protect
+salient|a|most important
+sanction|n|official punishment
+sanity|n|healthy mind
+saturate|v|fill completely
+scapegoat|n|person blamed
+scarce|a|hard to find
+scarcity|n|lack, shortage
+scathing|a|very critical
+scoff|v|laugh at
+scramble|v|rush
+scrupulous|a|very careful, honest
+scrutinize|v|look at closely
+scrutiny|n|close checking
+seamless|a|smooth, no gaps
+seamlessly|a|smoothly
+seethe|v|be very angry
+semblance|n|outward look
+sentient|a|able to feel
+sever|v|cut off
+severance|n|pay when losing a job
+severity|n|how serious it is
+shady|a|not honest
+shrewd|a|clever, sharp
+shudder|v|shake with fear
+simulate|v|imitate, model
+simulation|n|computer model
+simultaneously|a|at the same time
+sinister|a|evil, threatening
+skeptic|n|person who doubts
+skeptical|a|having doubts
+skepticism|n|doubt
+skirmish|n|small fight
+skyrocket|v|rise very fast
+sluggish|a|slow
+solace|n|comfort
+solicit|v|ask for
+sophisticated|a|advanced, complex
+sorely|a|very much
+sovereignty|n|power to rule itself
+sparse|a|few, thinly spread
+spearhead|v|lead
+speculate|v|guess
+speculation|n|guessing
+speculative|a|based on guessing
+sporadic|a|now and then
+spurious|a|false
+spurn|v|reject
+squander|v|waste
+staggering|a|shockingly large
+stagnant|a|not moving or growing
+stagnate|v|stop growing
+stagnation|n|lack of growth
+stalemate|n|no one can win
+stark|a|very clear, harsh
+staunch|a|loyal, firm
+staunchly|a|firmly
+steadfast|a|firm, loyal
+stifle|v|hold back
+stigma|n|public shame
+stipend|n|small regular pay
+stipulate|v|state as a rule
+strenuous|a|needing much effort
+stringent|a|very strict
+stymie|v|block
+subjective|a|based on opinion
+submissive|a|obeying easily
+subpoena|n|order to go to court
+subsequent|a|later, following
+subsequently|a|afterward
+subside|v|become less
+subsidize|v|help pay for
+subsidy|n|government money
+substantiate|v|prove
+substantial|a|large
+substantially|a|by a large amount
+subtle|a|not obvious
+subtlety|n|small, fine detail
+subvert|v|weaken from inside
+succinct|a|short and clear
+succumb|v|give in
+superficial|a|only on the surface
+superfluous|a|not needed
+supersede|v|replace
+supplant|v|replace
+suppress|v|hold down, stop
+suppression|n|holding down
+supremacy|n|being the strongest
+surge|v|rise suddenly
+surmise|v|guess
+surmount|v|overcome
+surpass|v|do better than
+surreal|a|like a strange dream
+surreptitiously|a|secretly
+surveillance|n|close watching
+susceptible|a|easily affected
+swath|n|large area
+sweeping|a|affecting many things
+syllogism|n|logical argument
+synthesis|n|mix of parts
+synthesize|v|combine
+systemic|a|in the whole system
+taboo|n|forbidden topic
+tacit|a|understood, not said
+tangible|a|real, touchable
+tantamount|a|equal in effect
+tedious|a|long and boring
+temporal|a|about time
+tenacious|a|not giving up
+tenet|n|basic belief
+tentative|a|not certain yet
+tentatively|a|not certainly yet
+tenuous|a|weak, thin
+tenure|n|time in a job
+thorny|a|difficult
+threshold|n|point where it starts
+thrive|v|do very well
+throttle|v|limit the flow
+thwart|v|stop a plan
+timid|a|shy, not brave
+tirade|n|long angry speech
+tout|v|praise to sell
+tractable|a|possible to solve
+traction|n|growing support
+trajectory|n|path
+tranche|n|one part of money
+transcend|v|go beyond
+transgression|n|breaking of a rule
+transient|a|lasting a short time
+tremor|n|small shaking
+trepidation|n|fear, worry
+trivial|a|not important
+truce|n|agreement to stop war
+tumult|n|noise and confusion
+tumultuous|a|noisy, full of change
+turbulent|a|full of sudden change
+turmoil|n|confusion, trouble
+tweak|v|change slightly
+tyranny|n|cruel rule
+ubiquitous|a|found everywhere
+ultimatum|n|final demand
+unanimous|a|with all agreeing
+unanimously|a|with all agreeing
+unassuming|a|modest
+uncanny|a|strange, eerie
+underlie|v|be the cause of
+undermine|v|weaken
+underpin|v|support, hold up
+underscore|v|stress, show clearly
+undisclosed|a|kept secret
+unequivocal|a|completely clear
+unfathomable|a|impossible to grasp
+unfold|v|develop, happen
+unfounded|a|without proof
+unleash|v|let loose
+unnerve|v|make nervous
+unprecedented|a|never seen before
+unravel|v|come apart; solve
+unrest|n|public anger, protest
+unruly|a|hard to control
+unscathed|a|not hurt
+unsettle|v|make worried
+unveil|v|show for the first time
+unwarranted|a|not deserved
+unwavering|a|firm, never changing
+unwieldy|a|hard to handle
+unwitting|a|not knowing
+unwittingly|a|without knowing
+upend|v|turn upside down
+upheaval|n|big, sudden change
+uproot|v|force from home
+utilitarian|a|useful, practical
+utopian|a|too perfect to be real
+vague|a|not clear
+vaguely|a|not clearly
+validate|v|prove correct
+vandalize|v|damage on purpose
+vehement|a|strong, angry
+vehemently|a|strongly, angrily
+venerable|a|old and respected
+verbose|a|using too many words
+verify|v|check it is true
+viable|a|able to work
+viability|n|ability to succeed
+vicious|a|cruel, violent
+vigilant|a|watchful
+vigorous|a|strong, active
+vigorously|a|with much energy
+vilify|v|say bad things about
+vindicate|v|prove was right
+virulent|a|very harmful
+visceral|a|from deep feeling
+vitriol|n|cruel, bitter words
+volatile|a|changing suddenly
+volatility|n|sudden changes
+vow|v|promise strongly
+vulnerability|n|weak point
+vulnerable|a|easily hurt
+wane|v|become weaker
+wary|a|careful, not trusting
+whimsical|a|playful, unusual
+whimsy|n|playful humor
+wield|v|hold and use
+withhold|v|refuse to give
+withstand|v|survive, resist
+woe|n|trouble, sadness
+wreckage|n|broken remains
+writhe|v|twist in pain
+yearn|v|want very much
+zealous|a|very eager
+zeitgeist|n|spirit of the time
+zenith|n|highest point

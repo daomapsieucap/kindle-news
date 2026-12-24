@@ -270,8 +270,7 @@ def build_epub(articles, settings, now, path):
     total = minutes(sum(a["words"] for a in articles), speed)
     book.set_cover("cover.png", make_cover(now.date(), [a["title"] for a in articles]),
                    create_page=False)
-    language = settings.get("word_hints") or "off"
-    table = load_hints(language) if language != "off" else {}
+    table = load_hints() if settings.get("word_hints") not in (None, False, "off") else {}
     bodies, files = add_images(articles, settings)
     for number, (name, data) in enumerate(files.items(), 1):
         book.add_item(epub.EpubItem(uid=f"image_{number}", file_name=name,

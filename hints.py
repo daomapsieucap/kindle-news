@@ -8,7 +8,6 @@ WORD_LIST = Path(__file__).parent / "hints.txt"
 SKIP_TAGS = {"a", "code", "pre", "h2", "h3", "h4", "sup", "sub", "ruby", "rt", "figcaption"}
 WORD = re.compile(r"(?<![\w'\u2019-])[a-z]+(?![\w'\u2019-])")  # capitals are often names
 VIETNAMESE = re.compile(r"[ăâđêôơư\u1ea0-\u1ef9]", re.I)
-COLUMNS = {"english": 2, "vietnamese": 3}
 IRREGULAR = {"criterion": (), "hypothesis": ("hypotheses",), "synthesis": ("syntheses",),
              "oversee": ("oversees", "oversaw", "overseen", "overseeing"),
              "withhold": ("withholds", "withheld", "withholding"),
@@ -43,7 +42,7 @@ def forms(word, kind):
     return tuple(result)
 
 
-def load_hints(language):
+def load_hints():
     """Map every form of every listed word to (listed word, hint)."""
     table = {}
     for line in WORD_LIST.read_text(encoding="utf-8").splitlines():
@@ -52,7 +51,7 @@ def load_hints(language):
             for form in forms(columns[0], columns[1]):
                 # A word's own entry wins over another word's ending.
                 if form == columns[0] or form not in table:
-                    table[form] = (columns[0], columns[COLUMNS[language]])
+                    table[form] = (columns[0], columns[2])
     return table
 
 

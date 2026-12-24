@@ -9,7 +9,7 @@ settings:
   min_words: 250               # skip short notes, and teasers whose full text is not open
   max_per_source: 2            # no source gets more articles than this in one issue
   max_age_days: 7              # articles wait up to a week for their turn
-  word_hints: english          # hints above harder English words: english, vietnamese or off
+  word_hints: true             # simple meanings above harder English words, or false
   images: true                 # pictures from the articles, in black and white
   skip_crime: true             # leave out stories that are mainly about violent crime
   skip_religion: false         # true leaves out stories that are mainly about religion or spirituality

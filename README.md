@@ -75,7 +75,7 @@ These are at the top of `sources.yml`:
 | `min_words` | skips articles shorter than this |
 | `max_per_source` | the most articles one source can have in an issue |
 | `max_age_days` | how old an article can be |
-| `word_hints` | `english`, `vietnamese` or `off` |
+| `word_hints` | `true` shows simple meanings above harder English words |
 | `skip_crime` | `true` leaves out stories that are mainly about violent crime |
 | `skip_religion` | `true` leaves out stories that are mainly about religion or spirituality |
 
