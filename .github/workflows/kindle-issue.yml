@@ -3,8 +3,8 @@ name: Kindle issue
 on:
   schedule:
     # For delivery by 5 AM. GitHub starts scheduled jobs hours late and skips most of them, so
-    # there is a try every 15 minutes from the evening before. The first one after midnight that
-    # works sends the issue, and the others do nothing. Only Saturdays: "8,23,38,53 0-6 * * 6"
+    # there is a try every 15 minutes from the evening before. The first one that works sends
+    # the issue for the next morning, and the others do nothing. Only Saturdays: "8,23,38,53 0-6 * * 6"
     - cron: "8,23,38,53 0-6,20-23 * * *"
       timezone: "Asia/Ho_Chi_Minh"
   workflow_dispatch:
@@ -14,7 +14,7 @@ on:
         type: boolean
         default: false
       only_if_unsent:
-        description: Do nothing if today's issue was already sent
+        description: Do nothing if the issue for that day was already sent
         type: boolean
         default: false
 
