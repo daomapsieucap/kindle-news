@@ -3,9 +3,10 @@ name: Kindle issue
 on:
   schedule:
     # For delivery by 5 AM. GitHub starts scheduled jobs hours late and skips most of them, so
-    # there is a try every 15 minutes from the evening before. The first one that works sends
-    # the issue for the next morning, and the others do nothing. Only Saturdays: "8,23,38,53 0-6 * * 6"
-    - cron: "8,23,38,53 0-6,20-23 * * *"
+    # there is a try every 15 minutes from the evening before. One that starts in the evening
+    # waits until midnight. The first one after midnight sends the issue, and the others do
+    # nothing. Only Saturdays: "8,23,38,53 0-6 * * 6"
+    - cron: "8,23,38,53 0-6,19-23 * * *"
       timezone: "Asia/Ho_Chi_Minh"
   workflow_dispatch:
     inputs:
@@ -14,7 +15,7 @@ on:
         type: boolean
         default: false
       only_if_unsent:
-        description: Do nothing if the issue for that day was already sent
+        description: Do nothing if today's issue was already sent
         type: boolean
         default: false
 
@@ -22,10 +23,39 @@ permissions:
   contents: write
 
 concurrency:
-  group: kindle-issue
+  # A run started by hand does not have to stand in line behind one that waits for midnight.
+  group: kindle-issue-${{ github.event_name }}
 
 jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    outputs:
+      ready: ${{ steps.midnight.outputs.ready }}
+    steps:
+      - name: Wait until midnight if it is evening
+        id: midnight
+        run: |
+          seconds=$(( $(date -d "tomorrow 00:01" +%s) - $(date +%s) ))
+          if [ "$EVENT" != "schedule" ] || [ "$(date +%-H)" -lt 19 ]; then
+            seconds=0
+          elif [ "$(gh api "repos/$GITHUB_REPOSITORY" -q .private)" != "false" ] && [ "$seconds" -gt 1800 ]; then
+            # Waiting is free in a public repository, but uses up the monthly minutes of a private one.
+            echo "Too early. A private repository only waits for the last 30 minutes before midnight."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "Waiting $((seconds / 60)) minutes."
+          sleep "$seconds"
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+        env:
+          TZ: Asia/Ho_Chi_Minh
+          EVENT: ${{ github.event_name }}
+          GH_TOKEN: ${{ github.token }}
+
   send:
+    needs: wait
+    if: needs.wait.outputs.ready == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

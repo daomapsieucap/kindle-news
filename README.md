@@ -71,8 +71,7 @@ These are at the top of `sources.yml`:
 | Setting | What it does |
 | --- | --- |
 | `title` | the name of the issue on your Kindle |
-| `timezone` | decides the date of each issue; change it in the workflow file too |
-| `next_day_from` | the evening hour from which the job makes the next day's issue |
+| `timezone` | decides the date of each issue; change `timezone` and `TZ` in the workflow file too |
 | `max_minutes`, `words_per_minute` | how long an issue can be |
 | `min_words` | skips articles shorter than this |
 | `max_per_source` | the most articles one source can have in an issue |
@@ -82,7 +81,7 @@ These are at the top of `sources.yml`:
 | `skip_crime` | `true` leaves out stories that are mainly about violent crime |
 | `skip_religion` | `true` leaves out stories that are mainly about religion or spirituality |
 
-**Delivery time:** change the `cron` and `timezone` lines in `.github/workflows/kindle-issue.yml`. GitHub often starts scheduled jobs hours late or skips them, so the job tries every 15 minutes from 8 PM to 7 AM. The first try that works sends the issue for the next morning, sometimes already in the evening, and the others do nothing. An issue can still be late on some days.
+**Delivery time:** change the `cron`, `timezone` and `TZ` lines in `.github/workflows/kindle-issue.yml`. GitHub often starts scheduled jobs hours late or skips them, so the job tries every 15 minutes from 7 PM to 7 AM. A try that starts in the evening waits until midnight. The first one after midnight sends the issue, and the others do nothing. In a private repository only the last 30 minutes before midnight count, because waiting uses up your free minutes there. An issue can still be late on some days.
 
 **Weekly instead of daily:** the first lines of `sources.yml` say what to change.
 

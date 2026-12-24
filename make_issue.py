@@ -352,11 +352,6 @@ def check_pictures(sources, record_key):
             log(f"Source {number}: FAILED, {type(error).__name__}", f" from {source['name']}: {error}")
 
 
-def issue_day(now, next_day_from):
-    """The day an issue is for. From a set hour in the evening, that is already tomorrow."""
-    return now + timedelta(days=1) if now.hour >= next_day_from else now
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sources", type=Path, default=HERE / "sources.yml")
@@ -374,8 +369,7 @@ def main():
     if not sources:
         sys.exit("No sources yet. Add some to sources.yml.")
     now = datetime.now(ZoneInfo(settings["timezone"]))
-    day = issue_day(now, settings.get("next_day_from", 24))
-    today = f"{day:%Y-%m-%d}"
+    today = f"{now:%Y-%m-%d}"
     state = json.loads(args.state.read_text(encoding="utf-8")) if args.state.exists() else {}
     # Entries from before there was a key are scrambled here too.
     seen, last_sent = ({record_name(k, record_key): v for k, v in state.get(part, {}).items()}
@@ -388,7 +382,7 @@ def main():
         check_mail()
         return
     if args.once_a_day and today in last_sent.values():
-        log(f"The issue for {today} was already sent.")
+        log("Today's issue was already sent.")
         return
     # Whoever has waited longest goes first, so rare writers are not crowded out.
     sources = sorted(sources, key=lambda s: last_sent.get(record_name(s["name"], record_key), ""))
@@ -417,7 +411,7 @@ def main():
         log("Nothing new this time.")
         return
     path = args.out / f"kindle-news-{today}.epub"
-    total = build_epub(articles, settings, day, path)
+    total = build_epub(articles, settings, now, path)
     log(f"Made {path}: {len(articles)} articles, about {total} minutes")
 
     if args.send:

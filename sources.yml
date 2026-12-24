@@ -4,7 +4,6 @@
 settings:
   title: Kindle News
   timezone: Asia/Ho_Chi_Minh   # GMT+7
-  next_day_from: 20            # from 8 PM, make the issue for the next day; 24 turns this off
   max_minutes: 20              # the issue never plans more reading than this
   words_per_minute: 230
   min_words: 250               # skip short notes, and teasers whose full text is not open
