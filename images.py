@@ -1,6 +1,7 @@
 """Keep the pictures in articles, sized for a black and white e-reader.
 
 A picture that is missing, broken or only decoration is left out, never a reason to fail."""
+import copy
 import html
 import io
 import re
@@ -17,6 +18,8 @@ MAX_PER_ARTICLE = 12
 MAX_ISSUE_BYTES = 10_000_000  # Gmail stops at 25 MB, and email makes files a third larger
 MAX_DOWNLOAD_BYTES = 15_000_000
 Image.MAX_IMAGE_PIXELS = 60_000_000  # refuse absurdly large pictures
+CREDIT = re.compile(r"\b(?:photos?|photographs?|images?|illustrations?|artwork|graphic|map|chart|credit|courtesy)\b"
+                    r"\s*(?::|by\b|courtesy\b|via\b|of the\b|/)|\u00a9|getty images|shutterstock|wikimedia|unsplash|flickr|AP Photo", re.I)
 LAZY = ("data-src", "data-lazy-src", "data-original")
 
 
@@ -50,12 +53,63 @@ def show_backgrounds(root):
             element.insert(0, image)
 
 
+def looks_like_caption(element):
+    """Whether the text after a picture describes it: named so by the site, all in small or
+    slanted letters, or a short line with a photo credit."""
+    if re.search(r"caption|credit", element.get("class") or "", re.I):
+        return True
+    text = " ".join(element.text_content().split())
+    if element.tag not in ("p", "div", "small", "em", "i") or not text or len(text.split()) > 40:
+        return False
+    styled = " ".join(" ".join(e.text_content() for e in element.xpath(
+        "descendant-or-self::*[self::em or self::i or self::small][not(ancestor::em or ancestor::i or ancestor::small)]")).split())
+    return styled == text or bool(CREDIT.search(text))
+
+
+def mark_captions(root):
+    """Turn pictures with a description that is not marked as one into proper figures."""
+    for image in list(root.iter("img")):
+        if any(e.tag == "figure" for e in image.iterancestors()):
+            continue
+        block, note = image, None
+        for _ in range(5):
+            inside = [e for e in block.iterdescendants() if re.search(r"caption", str(e.get("class")), re.I)
+                      and e.find(".//img") is None and e.text_content().strip()]
+            words = " ".join(block.text_content().split())
+            if inside and words == " ".join(inside[0].text_content().split()):
+                note = inside[0]
+                break
+            if words or (block.tail or "").strip():
+                break  # the picture sits inside running text
+            below = block.getnext()
+            if below is not None:
+                if isinstance(below.tag, str) and below.find(".//img") is None and looks_like_caption(below):
+                    note = below
+                break
+            block = block.getparent()
+            if block is None or block is root or block.tag in ("body", "article", "main"):
+                break
+        if note is None:
+            continue
+        text = " ".join(note.text_content().split())
+        note.drop_tree()
+        figure = lxml_html.Element("figure")
+        parent, tail = block.getparent(), block.tail
+        parent.replace(block, figure)
+        figure.tail, block.tail = tail, None
+        figure.append(block)
+        caption = lxml_html.Element("figcaption")
+        caption.text = text
+        figure.append(caption)
+
+
 def tidy(markup, base):
     """Reduce every picture to a plain figure with its caption, ready for cleaning."""
     if not re.search("<img|<figure|background-image", markup):
         return markup
     root = lxml_html.fragment_fromstring(markup, create_parent="div")
     show_backgrounds(root)
+    mark_captions(root)
     for figure in list(root.iter("figure")):
         if figure.find(".//img") is None:  # a video, or a table or quote, which may stay
             for note in figure.findall(".//figcaption"):
@@ -97,6 +151,8 @@ def tidy(markup, base):
 def page_captions(page, base):
     """Captions by picture address, because extracting an article from its page loses them."""
     captions = {}
+    page = copy.deepcopy(page)
+    mark_captions(page)
     for figure in page.iter("figure"):
         caption = caption_of(figure)
         for image in figure.iter("img"):
@@ -244,6 +300,7 @@ def place(bodies, user_agent):
         body = re.sub(r"<img\b[^>]*>", picture, body)
         # In a block of its own, so that no reader puts the caption beside the picture.
         body = re.sub(r"<figure>((?:\s*<img\b[^>]*>)+)", r"<figure><div>\1</div>", body)
+        body = re.sub(r"<figure>(?=<div>(?:(?!</figure>).)*<figcaption>)", '<figure class="described">', body, flags=re.S)
         # A caption without its picture would only confuse.
         body = re.sub(r"<figure>(?:(?!<img|</figure>).)*</figure>", "", body, flags=re.S)
         body = re.sub(r"<p>(\s|&nbsp;|\u00a0)*</p>", "", body)

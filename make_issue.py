@@ -257,7 +257,7 @@ def build_epub(articles, settings, now, path):
         "pre{white-space:pre-wrap;font-size:.8em} li{margin-bottom:.4em} "
         "figure,figcaption{display:block;clear:both} figure{margin:1em 0;text-align:center;page-break-inside:avoid} "
         "img{display:block;max-width:100%;height:auto;margin:.7em auto} "
-        "figcaption{margin:0;padding-top:.5em;font-size:.8em;line-height:1.3;color:#333} "
+        ".described img{margin-bottom:0} figcaption{margin:0;padding-top:.25em;font-size:.8em;line-height:1.3;color:#333} "
         ".hinted{line-height:2} rt{font-size:.65em;color:#333}"))
     book.add_item(style)
 
@@ -344,9 +344,12 @@ def check_pictures(sources, record_key):
             for article in map(complete, newest):
                 add_page_images(article)
                 linked = article["body"].count("<img")
-                files = images.place([article["body"]], USER_AGENT)[1]
+                bodies, files = images.place([article["body"]], USER_AGENT)
+                described = bodies[0].count("<figcaption")
+                near = len(re.findall(r'<img[^>]*>(?:</?(?:div|figure|p)>|\s)*<p>(?:(?!</p>).){1,200}</p>', bodies[0], re.S))
                 log(f"  {article['words']} words, {'page' if article.get('from_page') else 'feed'} text, "
-                    f"{linked} pictures linked, {len(files)} usable")
+                    f"{linked} pictures linked, {len(files)} usable, "
+                    f"{described} with a description, {near} others above a short paragraph")
         except Exception as error:
             log(f"Source {number}: FAILED, {type(error).__name__}", f" from {source['name']}: {error}")
 
