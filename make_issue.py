@@ -119,16 +119,17 @@ def word_count(markup):
 
 
 def article_from_page(url):
-    original = fetch(url)
+    original = trafilatura.load_html(fetch(url))
+    captions = {}
+    try:
+        images.show_backgrounds(original)
+        captions = images.page_captions(original, url)
+    except Exception as error:
+        log("  could not read the pictures of a page", f" {url}: {error}")
     page = trafilatura.extract(original, url=url, output_format="html", include_images=True,
                                include_comments=False, include_formatting=True) or ""
     body = re.search(r"<body>(.*)</body>", page, re.S)
-    text = body.group(1) if body else page
-    try:
-        text = images.restore_captions(text, images.page_captions(original, url))
-    except Exception as error:
-        log("  could not read the captions of a page", f" {url}: {error}")
-    return clean(text, url)
+    return clean(images.restore_captions(body.group(1) if body else page, captions), url)
 
 
 def load_articles(source, cutoff, seen, record_key=""):
@@ -173,6 +174,7 @@ def complete(article):
             page = article_from_page(article["link"])
             if word_count(page) > word_count(article["body"]):
                 article["body"] = drop_repeated_title(page, article["title"])
+                article["from_page"] = True
         except Exception as error:
             log("  could not open a page", f" for {article['title']!r}: {error}")
     article["words"] = word_count(article["body"])
@@ -213,10 +215,24 @@ def minutes(words, speed):
     return max(1, round(words / speed))
 
 
+def add_page_images(article):
+    """Many feeds leave out some or all of an article's pictures, so look on its page too."""
+    if article.get("from_page") or not article["link"].startswith("http"):
+        return
+    before = article["body"].count("<img")
+    try:
+        article["body"] = images.add_missing(article["body"], article_from_page(article["link"]))
+        log(f"  pictures in the feed: {before}, added from the page: {article['body'].count('<img') - before}")
+    except Exception as error:
+        log("  could not look for pictures on a page", f" for {article['title']!r}: {error}")
+
+
 def add_images(articles, settings):
     """Swap the picture links for small pictures. Without them the issue still goes out."""
     files = {}
     if settings.get("images", True):
+        for article in articles:
+            add_page_images(article)
         try:
             bodies, files = images.place([a["body"] for a in articles], USER_AGENT)
         except Exception as error:

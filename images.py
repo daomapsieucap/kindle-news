@@ -40,11 +40,22 @@ def caption_of(figure):
     return " ".join(note.text_content().split()) if note is not None else ""
 
 
+def show_backgrounds(root):
+    """Some sites paint wide photos behind an element, where a book would lose them."""
+    for element in list(root.xpath(".//*[contains(@style, 'background-image')]")):
+        found = re.search(r"background-image:\s*url\(\s*['\"]?(.*?)['\"]?\s*\)", element.get("style"))
+        if found and element.find(".//img") is None:
+            image = lxml_html.Element("img", src=found[1])
+            image.tail, element.text = element.text, None
+            element.insert(0, image)
+
+
 def tidy(markup, base):
     """Reduce every picture to a plain figure with its caption, ready for cleaning."""
-    if "<img" not in markup and "<figure" not in markup:
+    if not re.search("<img|<figure|background-image", markup):
         return markup
     root = lxml_html.fragment_fromstring(markup, create_parent="div")
+    show_backgrounds(root)
     for figure in list(root.iter("figure")):
         if figure.find(".//img") is None:  # a video, or a table or quote, which may stay
             for note in figure.findall(".//figcaption"):
@@ -70,7 +81,7 @@ def tidy(markup, base):
     for image in list(root.iter("img")):
         source = address(image, base)
         tiny = any((image.get(side) or "").strip() in ("0", "1") for side in ("width", "height"))
-        alt = image.get("alt") or ""
+        alt = html.unescape(image.get("alt") or "")
         if tiny or not source.startswith("http"):  # an invisible counter, or nothing to load
             image.drop_tree()
             continue
@@ -86,7 +97,7 @@ def tidy(markup, base):
 def page_captions(page, base):
     """Captions by picture address, because extracting an article from its page loses them."""
     captions = {}
-    for figure in lxml_html.fromstring(page).iter("figure"):
+    for figure in page.iter("figure"):
         caption = caption_of(figure)
         for image in figure.iter("img"):
             if caption:
@@ -124,7 +135,39 @@ def drop_repeats(markup):
 
     markup = re.sub(r"<figcaption>((?:(?!</figcaption>).)*)</figcaption></figure>((?:\s*<p>(?:(?!</p>).)*</p>){1,3})",
                     after_picture, markup, flags=re.S)
-    return re.sub(r"<p>(?:\s|<br/?>)*(?:Photo|Photograph|Image) (?:by|courtesy of) [^<.]{3,80}</p>", "", markup)
+    return re.sub(r"(?<!</figure>)(?<!\">)<p>(?:\s|<br/?>)*(?:Photo|Photograph|Image) (?:by|courtesy of) [^<.]{3,80}</p>", "", markup)
+
+
+def add_missing(body, page):
+    """Copy pictures that only the web page has into the text from the feed. Each goes above the
+    paragraph it stands above on the page, so pictures from menus and other articles stay out."""
+    def key(block):
+        return re.sub(r"\W+", "", html.unescape(re.sub(r"<[^>]+>", "", block))).lower()[:60]
+
+    def name(source):
+        file = html.unescape(source).split("?")[0].rsplit("/", 1)[-1].rsplit(".", 1)[0]
+        return re.sub(r"(-scaled|-\d+x\d+)+$", "", file)
+
+    text = r"<(p|h2|h3|h4)>(?:(?!</\1>).)*</\1>"
+    places = {}
+    for block in re.finditer(text, body, re.S):
+        places.setdefault(key(block[0]), block.start())
+    present = {name(s) for s in re.findall(r'<img [^>]*?src="([^"]*)"', body)}
+    blocks = [b[0] for b in re.finditer(rf"<figure>.*?</figure>|<img\b[^>]*>|{text}", page, re.S)]
+    added = []
+    for number, block in enumerate(blocks):
+        source = re.search(r'<img [^>]*?src="([^"]*)"', block)
+        if not source or name(source[1]) in present:
+            continue
+        below = [key(b) for b in blocks[number + 1:number + 5] if "<img" not in b]
+        spot = next((places[k] for k in below if k and k in places), None)
+        if spot is not None:
+            present.add(name(source[1]))
+            picture = block if block.startswith("<figure>") else re.search(r"<img\b[^>]*>", block)[0]
+            added.append((spot, picture))
+    for spot, picture in sorted(added, key=lambda a: a[0], reverse=True):
+        body = body[:spot] + picture + body[spot:]
+    return body
 
 
 def shrink(data):
