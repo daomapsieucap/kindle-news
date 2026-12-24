@@ -335,6 +335,22 @@ def send(path, title):
         server.send_message(message)
 
 
+def check_pictures(sources, record_key):
+    """Try the newest articles of each source and count the pictures that load."""
+    for number, source in enumerate(sources, 1):
+        try:
+            newest = load_articles(source, datetime.now(timezone.utc) - timedelta(days=30), {}, record_key)[:4]
+            log(f"Source {number}: trying {len(newest)} articles", f" from {source['name']}")
+            for article in map(complete, newest):
+                add_page_images(article)
+                linked = article["body"].count("<img")
+                files = images.place([article["body"]], USER_AGENT)[1]
+                log(f"  {article['words']} words, {'page' if article.get('from_page') else 'feed'} text, "
+                    f"{linked} pictures linked, {len(files)} usable")
+        except Exception as error:
+            log(f"Source {number}: FAILED, {type(error).__name__}", f" from {source['name']}: {error}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sources", type=Path, default=HERE / "sources.yml")
@@ -361,6 +377,7 @@ def main():
         known = sum(record_name(s["name"], record_key) in last_sent for s in sources)
         log(f"Private source list: {bool(record_key)}. Sources: {len(sources)}, "
             f"of which {known} are in the record of what was sent.")
+        check_pictures(sources, record_key)
         check_mail()
         return
     if args.once_a_day and today in last_sent.values():
