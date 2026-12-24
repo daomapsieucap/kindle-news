@@ -271,7 +271,7 @@ def build_epub(articles, settings, now, path):
     total = minutes(sum(a["words"] for a in articles), speed)
     book.set_cover("cover.png", make_cover(now.date(), [a["title"] for a in articles]),
                    create_page=False)
-    table = load_hints() if settings.get("word_hints") not in (None, False, "off") else {}
+    table = load_hints() if settings.get("word_hints") else {}
     bodies, files = add_images(articles, settings)
     for number, (name, data) in enumerate(files.items(), 1):
         book.add_item(epub.EpubItem(uid=f"image_{number}", file_name=name,
@@ -345,11 +345,9 @@ def check_pictures(sources, record_key):
                 add_page_images(article)
                 linked = article["body"].count("<img")
                 bodies, files = images.place([article["body"]], USER_AGENT)
-                described = bodies[0].count("<figcaption")
-                near = len(re.findall(r'<img[^>]*>(?:</?(?:div|figure|p)>|\s)*<p>(?:(?!</p>).){1,200}</p>', bodies[0], re.S))
                 log(f"  {article['words']} words, {'page' if article.get('from_page') else 'feed'} text, "
                     f"{linked} pictures linked, {len(files)} usable, "
-                    f"{described} with a description, {near} others above a short paragraph")
+                    f"{bodies[0].count('<figcaption')} with a description")
         except Exception as error:
             log(f"Source {number}: FAILED, {type(error).__name__}", f" from {source['name']}: {error}")
 

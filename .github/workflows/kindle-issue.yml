@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       check_only:
-        description: Only test the sources, pictures and email details, send nothing
+        description: Only test the sources, pictures and email sign-in, send nothing
         type: boolean
         default: false
 

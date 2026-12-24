@@ -19,7 +19,8 @@ MAX_ISSUE_BYTES = 10_000_000  # Gmail stops at 25 MB, and email makes files a th
 MAX_DOWNLOAD_BYTES = 15_000_000
 Image.MAX_IMAGE_PIXELS = 60_000_000  # refuse absurdly large pictures
 CREDIT = re.compile(r"\b(?:photos?|photographs?|images?|illustrations?|artwork|graphic|map|chart|credit|courtesy)\b"
-                    r"\s*(?::|by\b|courtesy\b|via\b|of the\b|/)|\u00a9|getty images|shutterstock|wikimedia|unsplash|flickr|AP Photo", re.I)
+                    r"\s*(?::|by\b|courtesy\b|via\b|of the\b|/)|\u00a9|getty images|shutterstock|wikimedia|"
+                    r"unsplash|flickr|AP Photo", re.I)
 LAZY = ("data-src", "data-lazy-src", "data-original")
 
 
@@ -172,8 +173,7 @@ def restore_captions(markup, captions):
             return match[0]
         return f"<figure>{match[0]}<figcaption>{html.escape(caption)}</figcaption></figure>"
 
-    markup = re.sub(r"<img\b[^>]*>", figure, markup)
-    return markup
+    return re.sub(r"<img\b[^>]*>", figure, markup)
 
 
 def drop_repeats(markup):
@@ -227,7 +227,7 @@ def add_missing(body, page):
 
 
 def shrink(data):
-    """Return the picture as a grayscale JPEG with its size, or None if it is only decoration."""
+    """Return the picture as a small grayscale JPEG, or None if it is only decoration."""
     with Image.open(io.BytesIO(data)) as picture:
         width, height = picture.size
         if min(width, height) < 80 or max(width, height) < 200 or width > 5 * height:
@@ -303,8 +303,7 @@ def place(bodies, user_agent):
         body = re.sub(r"<figure>(?=<div>(?:(?!</figure>).)*<figcaption>)", '<figure class="described">', body, flags=re.S)
         # A caption without its picture would only confuse.
         body = re.sub(r"<figure>(?:(?!<img|</figure>).)*</figure>", "", body, flags=re.S)
-        body = re.sub(r"<p>(\s|&nbsp;|\u00a0)*</p>", "", body)
-        results.append(body)
+        results.append(re.sub(r"<p>(\s|&nbsp;|\u00a0)*</p>", "", body))
     return results, files
 
 

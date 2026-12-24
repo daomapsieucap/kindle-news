@@ -12,6 +12,7 @@
 | --- | --- |
 | **A short daily read** | Up to 20 minutes, ready before you wake up |
 | **Full articles** | Not just teasers, where the site allows it |
+| **Pictures** | In black and white, with their descriptions |
 | **A new cover every day** | The date and headlines, also on your lock screen |
 | **Word hints** | Simple meanings above harder English words |
 | **No repeats** | Each article is sent once, and sources take turns |
@@ -36,7 +37,7 @@ You need a GitHub account, a Gmail account and a Kindle that is registered with 
    | `KINDLE_EMAIL` | your Kindle's address from step 2 |
 
 6. **Choose your sources and time zone.** See the next two sections.
-7. **Test it.** In the Actions tab, open "Kindle issue" and press "Run workflow". The issue should reach your Kindle within a few minutes. To test only the source list and the Gmail sign-in, tick the box before you run it, and nothing is sent.
+7. **Test it.** In the Actions tab, open "Kindle issue" and press "Run workflow". The issue should reach your Kindle within a few minutes. To test only the sources, their pictures and the Gmail sign-in, tick the box before you run it, and nothing is sent.
 
 ## Choose your sources
 
@@ -76,6 +77,7 @@ These are at the top of `sources.yml`:
 | `max_per_source` | the most articles one source can have in an issue |
 | `max_age_days` | how old an article can be |
 | `word_hints` | `true` shows simple meanings above harder English words |
+| `images` | `true` adds the pictures from the articles |
 | `skip_crime` | `true` leaves out stories that are mainly about violent crime |
 | `skip_religion` | `true` leaves out stories that are mainly about religion or spirituality |
 
@@ -90,7 +92,7 @@ On the Kindle, open Settings, then Device Options, and turn on Display Cover (ca
 ## Good to know
 
 - If a feed only has a teaser, the full text is taken from the article's web page. Paywalled articles are not unlocked, and some sites refuse automated readers.
-- Pictures are black and white and sized for a Paperwhite. One that cannot be loaded is left out.
+- Pictures are sized for a Paperwhite. If the feed leaves some out, the job looks for them on the article's web page. One that cannot be loaded is left out.
 - Word hints come from `hints.txt`, a hand-written list that you can edit. A hint gives the usual meaning of a word, which may not fit every sentence. Vietnamese articles get no hints.
 - The topic filters look for certain words in English and Vietnamese, so they can miss a story or remove one by mistake.
 - If one feed is broken, the issue is still made from the others. The run log in the Actions tab shows which one failed.
