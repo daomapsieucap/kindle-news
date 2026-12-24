@@ -10,7 +10,7 @@
 
 ## What you get
 
-| | |
+| Feature | What it means for you |
 | --- | --- |
 | **A short daily read** | Up to 20 minutes, ready before you wake up |
 | **Full articles** | Not just teasers, where the site allows it |
