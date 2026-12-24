@@ -90,7 +90,7 @@ On the Kindle, open Settings, then Device Options, and turn on Display Cover (ca
 ## Good to know
 
 - If a feed only has a teaser, the full text is taken from the article's web page. Paywalled articles are not unlocked, and some sites refuse automated readers.
-- Images inside articles are left out.
+- Pictures are black and white and sized for a Paperwhite. One that cannot be loaded is left out.
 - Word hints come from `hints.txt`, a hand-written list that you can edit. A hint gives the usual meaning of a word, which may not fit every sentence. Vietnamese articles get no hints.
 - The topic filters look for certain words in English and Vietnamese, so they can miss a story or remove one by mistake.
 - If one feed is broken, the issue is still made from the others. The run log in the Actions tab shows which one failed.

@@ -5,7 +5,7 @@ from pathlib import Path
 from lxml import html as lxml_html
 
 WORD_LIST = Path(__file__).parent / "hints.txt"
-SKIP_TAGS = {"a", "code", "pre", "h2", "h3", "h4", "sup", "sub", "ruby", "rt"}
+SKIP_TAGS = {"a", "code", "pre", "h2", "h3", "h4", "sup", "sub", "ruby", "rt", "figcaption"}
 WORD = re.compile(r"(?<![\w'\u2019-])[a-z]+(?![\w'\u2019-])")  # capitals are often names
 VIETNAMESE = re.compile(r"[ăâđêôơư\u1ea0-\u1ef9]", re.I)
 COLUMNS = {"english": 2, "vietnamese": 3}

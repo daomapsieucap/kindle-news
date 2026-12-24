@@ -22,6 +22,7 @@ import trafilatura
 import yaml
 from ebooklib import epub
 
+import images
 from cover import make_cover
 from hints import add_hints, is_vietnamese, load_hints
 from topics import is_crime_story, is_religious_story
@@ -31,7 +32,7 @@ USER_AGENT = "Mozilla/5.0 (compatible; kindle-epub-reader/1.0)"
 MIN_FULL_WORDS = 250  # shorter feed text is treated as a teaser
 KEEP_SEEN_DAYS = 60
 TAGS = {"p", "br", "hr", "h2", "h3", "h4", "ul", "ol", "li", "blockquote", "pre",
-        "code", "em", "strong", "b", "i", "a", "sup", "sub"}
+        "code", "em", "strong", "b", "i", "a", "sup", "sub", "img", "figure", "figcaption"}
 
 
 def log(message, private=""):
@@ -77,12 +78,16 @@ def fetch(url):
     return response.content
 
 
-def clean(raw):
-    """Keep readable text and simple formatting; drop images, scripts and embeds."""
+def clean(raw, base=""):
+    """Keep readable text, simple formatting and pictures; drop scripts and embeds."""
     raw = re.sub(r"<(/?)h1\b", r"<\1h2", raw or "", flags=re.I)
-    raw = re.sub(r"<figcaption\b.*?</figcaption>", "", raw, flags=re.I | re.S)
-    text = nh3.clean(raw, tags=TAGS, attributes={"a": {"href"}}, link_rel=None,
+    try:
+        raw = images.tidy(raw, base)
+    except Exception:
+        raw = images.remove(raw)
+    text = nh3.clean(raw, tags=TAGS, attributes={"a": {"href"}, "img": {"src", "alt"}}, link_rel=None,
                      url_schemes={"http", "https", "mailto"})
+    text = images.drop_repeats(text)
     # Links within the original page have nowhere to go in the book, so keep only their text.
     text = re.sub(r'<a href="(?!https?:|mailto:)[^"]*">(.*?)</a>', r"\1", text, flags=re.S)
     text = re.sub(r"<a [^>]*>\s*</a>", "", text)  # links that only held an image
@@ -114,10 +119,16 @@ def word_count(markup):
 
 
 def article_from_page(url):
-    page = trafilatura.extract(fetch(url), url=url, output_format="html",
-                               include_comments=False, include_formatting=True)
-    body = re.search(r"<body>(.*)</body>", page or "", re.S)
-    return clean(body.group(1) if body else page)
+    original = fetch(url)
+    page = trafilatura.extract(original, url=url, output_format="html", include_images=True,
+                               include_comments=False, include_formatting=True) or ""
+    body = re.search(r"<body>(.*)</body>", page, re.S)
+    text = body.group(1) if body else page
+    try:
+        text = images.restore_captions(text, images.page_captions(original, url))
+    except Exception as error:
+        log("  could not read the captions of a page", f" {url}: {error}")
+    return clean(text, url)
 
 
 def load_articles(source, cutoff, seen, record_key=""):
@@ -142,7 +153,7 @@ def load_articles(source, cutoff, seen, record_key=""):
             "key": key, "link": link, "source": source["name"],
             "title": clean_title(entry.get("title", "")),
             "author": entry.get("author", ""), "published": published,
-            "body": trim(max((clean(p) for p in parts), key=word_count), source.get("cut_at", [])),
+            "body": trim(max((clean(p, link) for p in parts), key=word_count), source.get("cut_at", [])),
         })
     return sorted(articles, key=lambda a: a["published"], reverse=True)
 
@@ -202,6 +213,20 @@ def minutes(words, speed):
     return max(1, round(words / speed))
 
 
+def add_images(articles, settings):
+    """Swap the picture links for small pictures. Without them the issue still goes out."""
+    files = {}
+    if settings.get("images", True):
+        try:
+            bodies, files = images.place([a["body"] for a in articles], USER_AGENT)
+        except Exception as error:
+            log("Could not add the pictures", f": {error}")
+    if not files:
+        bodies = [images.remove(a["body"]) for a in articles]
+    log(f"Pictures: {len(files)}, {sum(map(len, files.values())) / 1e6:.1f} MB")
+    return bodies, files
+
+
 def build_epub(articles, settings, now, path):
     day = f"{now:%A}, {now.day} {now:%B %Y}"
     speed = settings["words_per_minute"]
@@ -214,6 +239,8 @@ def build_epub(articles, settings, now, path):
         "body{line-height:1.5} h1{font-size:1.5em;line-height:1.2} "
         ".meta{font-size:.85em;color:#555} blockquote{margin-left:1em;font-style:italic} "
         "pre{white-space:pre-wrap;font-size:.8em} li{margin-bottom:.4em} "
+        "figure{margin:1em 0;text-align:center;page-break-inside:avoid} "
+        "img{max-width:100%;height:auto} figcaption{font-size:.8em;line-height:1.3;color:#333} "
         ".hinted{line-height:2} rt{font-size:.65em;color:#333}"))
     book.add_item(style)
 
@@ -229,13 +256,17 @@ def build_epub(articles, settings, now, path):
                    create_page=False)
     language = settings.get("word_hints") or "off"
     table = load_hints(language) if language != "off" else {}
+    bodies, files = add_images(articles, settings)
+    for number, (name, data) in enumerate(files.items(), 1):
+        book.add_item(epub.EpubItem(uid=f"image_{number}", file_name=name,
+                                    media_type="image/jpeg", content=data))
     rows, chapters = [], []
-    for number, a in enumerate(articles, 1):
+    for number, (a, body) in enumerate(zip(articles, bodies), 1):
         name = f"article_{number:02}.xhtml"
         title, source = html.escape(a["title"]), html.escape(a["source"])
         length = f"{minutes(a['words'], speed)} min"
         byline = f"{source}, {html.escape(a['author'])}" if a["author"] else source
-        lang, body = ("vi" if is_vietnamese(a["body"]) else "en"), a["body"]
+        lang = "vi" if is_vietnamese(body) else "en"
         if lang == "en" and table:
             hinted, count = add_hints(body, table)
             body = f'<div class="hinted">{hinted}</div>' if count else body
