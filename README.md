@@ -1,61 +1,99 @@
 # Kindle News
 
-Every morning this collects recent articles from the feeds in `sources.yml`, builds one EPUB of at most 20 minutes of reading, and emails it to a Kindle.
+Read the news on your Kindle instead of your phone. Every night this collects new articles from the feeds you choose, builds one short EPUB, and emails it to your Kindle before you wake up. It runs free on GitHub Actions, so you don't need a server or a computer that stays on.
+
+<img src="docs/cover.png" alt="Sample cover: a large date with the day's headlines on black" width="260">
+
+- **Full articles** where the site allows it, at most 20 minutes of reading a day
+- **A new cover every day** with the date and headlines, which also works as the lock screen
+- **Word hints:** short, simple meanings above harder English words, for people learning English
+- **No repeats**, and no source can take over an issue
+- **Private if you want:** your source list can stay hidden, even in a public repository
 
 ## Set up
 
-Your passwords only ever go into GitHub's secrets page. Never put them in a file or a chat.
+You need a GitHub account, a Gmail account and a Kindle that is registered with Amazon. A separate Gmail account just for sending is a good idea. Passwords only ever go into GitHub's secrets page. Never put them in a file.
 
-1. **GitHub:** fork this repository, then open its Actions tab and turn workflows on. Or put the files in a new repository, private or public.
-2. **Kindle address:** on Amazon, open [Manage Your Content and Devices](https://www.amazon.com/hz/mycd/myx), then Preferences, then Personal Document Settings. Note your Kindle's email address.
-3. **Allow your email:** on that same page, add your Gmail address to the Approved Personal Document E-mail List.
-4. **Gmail app password:** turn on 2-Step Verification in your Google account, then create a password at [App passwords](https://myaccount.google.com/apppasswords). It lets the job send email without your real password.
-5. **Secrets:** in the repository, open Settings, then Secrets and variables, then Actions. Add three secrets: `GMAIL_ADDRESS`, `GMAIL_APP_PASSWORD` and `KINDLE_EMAIL`.
-6. **Test:** open the Actions tab, choose "Kindle issue" and press "Run workflow". The issue should reach your Kindle within a few minutes.
+1. **Copy the project.** Fork this repository. In your fork, delete `seen.json`, which is the record of what the original has sent. Then open the Actions tab and turn workflows on, including the one called "Kindle issue".
+2. **Find your Kindle's email address.** On Amazon, open [Manage Your Content and Devices](https://www.amazon.com/hz/mycd/myx), then Preferences, then Personal Document Settings.
+3. **Allow your Gmail address.** On that same page, add it to the Approved Personal Document E-mail List. If you skip this, Amazon will not deliver the issues.
+4. **Create a Gmail app password.** Turn on 2-Step Verification in your Google account, then create one at [App passwords](https://myaccount.google.com/apppasswords). It lets the job send email without your real password.
+5. **Add three secrets.** In your repository, open Settings, then Secrets and variables, then Actions:
 
-## Change it
+   | Secret | Value |
+   | --- | --- |
+   | `GMAIL_ADDRESS` | the Gmail address that sends the issues |
+   | `GMAIL_APP_PASSWORD` | the app password from step 4 |
+   | `KINDLE_EMAIL` | your Kindle's address from step 2 |
 
-- Sources, reading time and articles per source: `sources.yml`. To keep your sources to yourself, see the next section.
-- Delivery day and time: the `cron` line in `.github/workflows/kindle-issue.yml`. It tries every hour from 8:23 PM to 4:23 AM, because GitHub can start a job hours late or skip it. Only the first try after midnight that works sends an issue.
-- Going weekly: the first lines of `sources.yml` say what to change.
+6. **Choose your sources and time zone.** See the next two sections.
+7. **Test it.** In the Actions tab, open "Kindle issue" and press "Run workflow". The issue should reach your Kindle within a few minutes. To test only the source list and the Gmail sign-in, tick the box before you run it, and nothing is sent.
 
-## Keep your sources private
+## Choose your sources
 
-The sources in `sources.yml` are only examples. To use your own without showing them, add one more secret named `SOURCES`:
+The sources in `sources.yml` are examples. Each one needs a name and the address of its RSS or Atom feed:
+
+    sources:
+      - name: Example Magazine
+        url: https://example.com/feed/
+        skip_titles: ["Newsletter:"]    # optional: skip articles whose title starts with this
+        cut_at: ["Support our work"]    # optional: leave out everything from this text on
+
+### Keep them private
+
+To use your own list without showing it, add a fourth secret named `SOURCES`. It replaces the examples and looks the same, with one extra line at the top:
 
     record_key: any long random text
     sources:
       - name: Example Magazine
         url: https://example.com/feed/
-        skip_titles: ["Newsletter:"]    # optional: leave out titles that start with this
-        cut_at: ["Support our work"]    # optional: leave out everything from here on
 
-It replaces the examples. The run logs then show only numbers instead of source names and titles, and `seen.json`, the record of what was already sent, is scrambled with your key. Keep the same key when you change your sources, or some articles may be sent twice. GitHub never shows a saved secret again, so keep a copy of the text.
+The run logs then show numbers instead of source names and titles, and `seen.json` is scrambled with your key. Two things to know:
+
+- Keep the same key when you change your sources, or some articles may be sent twice.
+- GitHub never shows a saved secret again, so keep your own copy of the text.
+
+## Change the settings
+
+These are at the top of `sources.yml`:
+
+| Setting | What it does |
+| --- | --- |
+| `title` | the name of the issue on your Kindle |
+| `timezone` | decides the date of each issue; change it in the workflow file too |
+| `max_minutes`, `words_per_minute` | how long an issue can be |
+| `min_words` | skips articles shorter than this |
+| `max_per_source` | the most articles one source can have in an issue |
+| `max_age_days` | how old an article can be |
+| `word_hints` | `english`, `vietnamese` or `off` |
+| `skip_crime` | `true` leaves out stories that are mainly about violent crime |
+
+**Delivery time:** change the `cron` and `timezone` lines in `.github/workflows/kindle-issue.yml`. GitHub can start a job hours late or skip it, so the job tries every hour from 8:23 PM to 4:23 AM. The first try after midnight that works sends the issue, and the others do nothing.
+
+**Weekly instead of daily:** the first lines of `sources.yml` say what to change.
 
 ## Use the cover as the lock screen
 
-On the Kindle, open Settings, then Device Options, and turn on Display Cover (called Show Cover on some models). Open the new issue once, and its cover appears when the Kindle sleeps. The setting is missing on Kindles that show ads on the lock screen.
-
-The cover has the shape of a normal book, so it is as tall as the others in your library. The lock screen is a little wider than that, so the cover is black at the edges to blend into the black bars a Kindle adds. The text stays clear of the edges in case yours crops the cover instead.
-
-## Word hints
-
-Harder English words get a short hint above them the first time they appear in an article. Vietnamese articles are left alone. The hints come from `hints.txt`, one word per line, so you can add, fix or delete words. In `sources.yml`, set `word_hints` to `english`, `vietnamese` or `off`. A hint gives the word's usual meaning, which will sometimes differ from its meaning in that sentence.
+On the Kindle, open Settings, then Device Options, and turn on Display Cover (called Show Cover on some models). Open the new issue once, and its cover appears when the Kindle sleeps. Kindles that show ads on the lock screen don't have this setting.
 
 ## Good to know
 
-- When a feed only has a teaser, the full text is taken from the article's web page if it is open to everyone. Paid posts are not unlocked.
-- Posts under 250 words are skipped, so teasers and short notes do not fill the issue. Change `min_words` to allow them.
+- If a feed only has a teaser, the full text is taken from the article's web page. Paywalled articles are not unlocked, and some sites refuse automated readers.
 - Images inside articles are left out.
-- Stories mainly about violent crime are left out. The check looks for certain words, so it can miss one or remove one by mistake. Set `skip_crime` to `false` to turn it off.
-- No source gets more than two articles in one issue, and sources that have waited longest go first. An article is never sent twice.
-- One broken feed does not stop the issue. The Actions log says which feed failed.
+- Word hints come from `hints.txt`, a hand-written list that you can edit. A hint gives the usual meaning of a word, which may not fit every sentence. Vietnamese articles get no hints.
+- The crime filter looks for certain words in English and Vietnamese, so it can miss a story or remove one by mistake.
+- If one feed is broken, the issue is still made from the others. The run log in the Actions tab shows which one failed.
+- The issues are for your own reading. The articles belong to their publishers, so please don't share the EPUBs.
 
 ## Try it on a computer
+
+You need Python 3.13.
 
     pip install -r requirements.txt
     python make_issue.py
 
-The EPUB appears in `out/`. Nothing is sent without `--send`.
+The EPUB appears in `out/`. Nothing is sent.
+
+## Credits
 
 The cover font is Lora, used under the license in `fonts/OFL.txt`.
