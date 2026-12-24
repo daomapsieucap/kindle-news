@@ -206,7 +206,7 @@ def build_epub(articles, settings, now, path):
     day = f"{now:%A}, {now.day} {now:%B %Y}"
     speed = settings["words_per_minute"]
     book = epub.EpubBook()
-    book.set_identifier(f"kindle-news-{now:%Y-%m-%d}")
+    book.set_identifier(f"{settings['title']} {now:%Y-%m-%d}")
     book.set_title(f"{settings['title']}: {now.day} {now:%b %Y}")
     book.set_language("en")
     book.add_author(settings["title"])
