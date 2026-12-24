@@ -2,7 +2,7 @@
 # To go weekly: set max_minutes to 90, max_per_source to 3 and max_age_days to 8 here,
 # and change the cron line in .github/workflows/kindle-issue.yml.
 settings:
-  title: Kindle News Test 2
+  title: Kindle News
   timezone: Asia/Ho_Chi_Minh   # GMT+7
   max_minutes: 20              # the issue never plans more reading than this
   words_per_minute: 230
