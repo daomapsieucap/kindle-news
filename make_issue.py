@@ -80,10 +80,13 @@ def fetch(url):
 def clean(raw):
     """Keep readable text and simple formatting; drop images, scripts and embeds."""
     raw = re.sub(r"<(/?)h1\b", r"<\1h2", raw or "", flags=re.I)
+    raw = re.sub(r"<figcaption\b.*?</figcaption>", "", raw, flags=re.I | re.S)
     text = nh3.clean(raw, tags=TAGS, attributes={"a": {"href"}}, link_rel=None,
                      url_schemes={"http", "https", "mailto"})
     # Links within the original page have nowhere to go in the book, so keep only their text.
     text = re.sub(r'<a href="(?!https?:|mailto:)[^"]*">(.*?)</a>', r"\1", text, flags=re.S)
+    text = re.sub(r"<a [^>]*>\s*</a>", "", text)  # links that only held an image
+    text = re.sub(r"<p>The post <a [^>]*>[^<]*</a> appeared first on <a [^>]*>[^<]*</a>\.</p>", "", text)
     return re.sub(r"<p>(\s|&nbsp;|\u00a0)*</p>", "", text).strip()
 
 
