@@ -81,7 +81,7 @@ These are at the top of `sources.yml`:
 | `skip_crime` | `true` leaves out stories that are mainly about violent crime |
 | `skip_religion` | `true` leaves out stories that are mainly about religion or spirituality |
 
-**Delivery time:** change the `cron` and `timezone` lines in `.github/workflows/kindle-issue.yml`. GitHub can start a job hours late or skip it, so the job tries every hour from 8:23 PM to 4:23 AM. The first try after midnight that works sends the issue, and the others do nothing.
+**Delivery time:** change the `cron` and `timezone` lines in `.github/workflows/kindle-issue.yml`. GitHub often starts scheduled jobs hours late or skips them, so the job tries every 15 minutes from 8 PM to 7 AM. The first try after midnight that works sends the issue, and the others do nothing. An issue can still be late on some days.
 
 **Weekly instead of daily:** the first lines of `sources.yml` say what to change.
 

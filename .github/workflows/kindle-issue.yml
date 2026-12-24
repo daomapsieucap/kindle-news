@@ -2,10 +2,10 @@ name: Kindle issue
 
 on:
   schedule:
-    # For delivery by 5 AM. GitHub can start scheduled jobs hours late or skip them, so there is
-    # a try every hour from the evening before. The first one after midnight that works sends
-    # the issue, and the others do nothing. Only Saturdays: "23 0-4 * * 6"
-    - cron: "23 0-4,20-23 * * *"
+    # For delivery by 5 AM. GitHub starts scheduled jobs hours late and skips most of them, so
+    # there is a try every 15 minutes from the evening before. The first one after midnight that
+    # works sends the issue, and the others do nothing. Only Saturdays: "8,23,38,53 0-6 * * 6"
+    - cron: "8,23,38,53 0-6,20-23 * * *"
       timezone: "Asia/Ho_Chi_Minh"
   workflow_dispatch:
     inputs:
