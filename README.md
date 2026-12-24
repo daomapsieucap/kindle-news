@@ -94,6 +94,6 @@ You need Python 3.13.
 
 The EPUB appears in `out/`. Nothing is sent.
 
-## Credits
+## License
 
-The cover font is Lora, used under the license in `fonts/OFL.txt`.
+The code is free to use, change and share under the MIT license in `LICENSE`. It was written with Claude. The cover font, Lora, has its own license in `fonts/OFL.txt`.
