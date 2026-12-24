@@ -13,6 +13,10 @@ on:
         description: Only test the sources, pictures and email sign-in, send nothing
         type: boolean
         default: false
+      only_if_unsent:
+        description: Do nothing if today's issue was already sent
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,7 +49,7 @@ jobs:
           fi
         env:
           CHECK_ONLY: ${{ inputs.check_only }}
-          ONCE: ${{ github.event_name == 'schedule' && '--once-a-day' || '' }}
+          ONCE: ${{ (github.event_name == 'schedule' || inputs.only_if_unsent) && '--once-a-day' || '' }}
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           KINDLE_EMAIL: ${{ secrets.KINDLE_EMAIL }}
