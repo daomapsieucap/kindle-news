@@ -10,7 +10,7 @@
 
 | Feature | What it means for you |
 | --- | --- |
-| **A short daily read** | Up to 20 minutes, ready before you wake up |
+| **A short daily read** | About 20 minutes at most, sent overnight |
 | **Full articles** | Not just teasers, where the site allows it |
 | **Pictures** | In black and white, with their descriptions |
 | **A new cover every day** | The date and headlines, also on your lock screen |
@@ -37,7 +37,7 @@ You need a GitHub account, a Gmail account and a Kindle that is registered with 
    | `KINDLE_EMAIL` | your Kindle's address from step 2 |
 
 6. **Choose your sources and time zone.** See the next two sections.
-7. **Test it.** In the Actions tab, open "Kindle issue" and press "Run workflow". The issue should reach your Kindle within a few minutes. To test only the sources, their pictures and the Gmail sign-in, tick the box before you run it, and nothing is sent.
+7. **Test it.** In the Actions tab, open "Kindle issue" and press "Run workflow". The issue should reach your Kindle within a few minutes. To test only the sources, their pictures and the Gmail sign-in, tick "Only test the sources, pictures and email sign-in, send nothing" before you run it.
 
 ## Choose your sources
 
@@ -71,7 +71,7 @@ These are at the top of `sources.yml`:
 | Setting | What it does |
 | --- | --- |
 | `title` | the name of the issue on your Kindle |
-| `timezone` | decides the date of each issue; change `timezone` and `TZ` in the workflow file too |
+| `timezone` | decides the date of each issue; [change it in the workflow file too](#when-it-arrives) |
 | `max_minutes`, `words_per_minute` | how long an issue can be |
 | `min_words` | skips articles shorter than this |
 | `max_per_source` | the most articles one source can have in an issue |
@@ -81,9 +81,21 @@ These are at the top of `sources.yml`:
 | `skip_crime` | `true` leaves out stories that are mainly about violent crime |
 | `skip_religion` | `true` leaves out stories that are mainly about religion or spirituality |
 
-**Delivery time:** change the `cron`, `timezone` and `TZ` lines in `.github/workflows/kindle-issue.yml`. GitHub often starts scheduled jobs hours late or skips them, so the job tries every 15 minutes from 7 PM to 7 AM. A try that starts in the evening waits until midnight. The first one after midnight sends the issue, and the others do nothing. In a private repository only the last 30 minutes before midnight count, because waiting uses up your free minutes there. An issue can still be late on some days.
-
 **Weekly instead of daily:** the first lines of `sources.yml` say what to change.
+
+## When it arrives
+
+The issue is sent after midnight, and the aim is before 5 AM. GitHub often starts scheduled jobs hours late or skips them, so the job tries every 15 minutes from 7 PM to 7 AM:
+
+- A run that starts in the evening waits until midnight.
+- The first run after midnight sends the issue. The others see that it was sent and do nothing.
+- If GitHub starts nothing all night, the issue is late or missing. You can then start it by hand.
+
+**Public or private:** waiting is free in a public repository. In a private one it uses up your free monthly minutes, so there only runs from 11:30 PM on wait, and a late issue is more likely.
+
+**Your time zone:** change it in three places: `timezone` in `sources.yml`, and `timezone` and `TZ` in `.github/workflows/kindle-issue.yml`.
+
+**Start it by hand:** in the Actions tab, open "Kindle issue" and press "Run workflow". Tick "Do nothing if today's issue was already sent" to avoid a second issue on the same day.
 
 ## Use the cover as the lock screen
 
