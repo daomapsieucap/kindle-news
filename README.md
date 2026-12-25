@@ -48,6 +48,7 @@ The sources in `sources.yml` are examples. Each one needs a name and the address
         url: https://example.com/feed/
         skip_titles: ["Newsletter:"]    # optional: skip articles whose title starts with this
         cut_at: ["Support our work"]    # optional: leave out everything from this text on
+        skip_endings: ["Read more"]    # optional: skip posts that end with this, because the rest is for paying readers
 
 ### Keep them private
 
