@@ -2,7 +2,7 @@
 
 <p align="center">Your favorite sites, as one short daily issue on your Kindle.</p>
 
-<p align="center"><picture><img src="docs/preview.png" alt="Two Kindles: one shows the daily cover with a large date and headlines, the other an article with small word hints above two words" width="640"></picture></p>
+<p align="center"><img src="docs/preview.png" alt="Two Kindles: one shows the daily cover with a large date and headlines, the other an article with small word hints above two words" width="640"></p>
 
 <p align="center"><sub>The cover on the lock screen, and an article with word hints</sub></p>
 
