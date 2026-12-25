@@ -195,7 +195,10 @@ def choose(by_source, budget_words, min_words, unwanted=lambda article: False, m
             if taken[number] >= most:
                 queue.clear()
             while queue:
-                article = complete(queue.pop(0))
+                article = queue.pop(0)
+                if any(article["key"] == other["key"] for other in chosen):
+                    continue  # two feeds of the same site can carry the same article
+                complete(article)
                 if article["words"] < min_words:
                     continue
                 if unwanted(article):
