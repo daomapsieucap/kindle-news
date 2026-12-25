@@ -150,11 +150,15 @@ def load_articles(source, cutoff, seen, record_key=""):
         parts.append(entry.get("summary", ""))
         if any(entry.get("title", "").startswith(t) for t in source.get("skip_titles", [])):
             continue
+        body = trim(max((clean(p, link) for p in parts), key=word_count), source.get("cut_at", []))
+        text = html.unescape(re.sub(r"<[^>]+>", " ", body)).strip()
+        if any(text.endswith(t) for t in source.get("skip_endings", [])):
+            continue  # such as posts that stop at "Read more" for people who don't pay
         articles.append({
             "key": key, "link": link, "source": source["name"],
             "title": clean_title(entry.get("title", "")),
             "author": entry.get("author", ""), "published": published,
-            "body": trim(max((clean(p, link) for p in parts), key=word_count), source.get("cut_at", [])),
+            "body": body,
         })
     return sorted(articles, key=lambda a: a["published"], reverse=True)
 
